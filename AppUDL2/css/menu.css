@@ -1,0 +1,129 @@
+:root{
+  --udl-azul: #0b2a5b;
+  --udl-rojo: #c8102e;
+}
+
+/* Contenedor */
+.menu-container{
+  margin-top: 24px;
+}
+
+
+/* Quitar estilos de link */
+.menu-container a{
+  color: inherit;
+  text-decoration: none;
+  -webkit-tap-highlight-color: transparent;
+}
+
+/* Botón (SIN FONDO) */
+.menu-btn{
+  height: 160px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  cursor: pointer;
+
+  /* ✅ quitar bordes/sombra Materialize */
+  background: transparent !important;
+  box-shadow: none !important;
+  border: none !important;
+
+  /* si quieres esquinas suaves aunque sea transparente */
+  border-radius: 16px;
+
+  transition: transform 0.2s ease;
+}
+
+.menu-btn:hover{
+  transform: scale(1.05);
+}
+
+/* Icono + texto en azul (fondo sigue transparente) */
+.menu-icon,
+.menu-text{
+  color: var(--udl-azul) !important;
+}
+
+/* Al presionar (click) se vuelven rojos */
+.menu-btn:active .menu-icon,
+.menu-btn:active .menu-text{
+  color: var(--udl-rojo) !important;
+}
+
+/* Texto */
+.menu-text{
+  font-weight: 600;
+  text-align: center;
+}
+
+/* 📱 Celular */
+@media only screen and (max-width: 600px){
+  .menu-icon{ font-size: 42px; margin-bottom: 10px; }
+  .menu-text{ font-size: 0.95rem; }
+}
+
+@media only screen and (max-width: 600px){
+
+  /* Reducir margen superior para que entren 8 */
+  .menu-container{
+    margin-top: 12px;
+  }
+
+  /* Botón más compacto */
+  .menu-btn{
+    height: 120px;          /* antes 160 */
+    padding: 6px 0;
+  }
+
+  /* Icono más compacto */
+  .menu-icon{
+    font-size: 38px;        /* antes 42 */
+    margin-bottom: 6px;
+  }
+
+  /* Texto más compacto */
+  .menu-text{
+    font-size: 0.85rem;
+    line-height: 1.1;
+  }
+
+  /* Reducir espacio entre filas */
+  .row .col{
+    margin-bottom: 4px;
+  }
+}
+
+
+/* 📱 Tablet (iconos más grandes) */
+@media only screen and (min-width: 601px) and (max-width: 992px){
+  .menu-icon{ font-size: 60px; margin-bottom: 12px; }
+  .menu-text{ font-size: 1.05rem; }
+}
+
+
+
+/* 💻 PC: centrar verticalmente el menú */
+@media only screen and (min-width: 993px){
+
+  body{
+    min-height: 100vh;
+  }
+
+  /* Contenedor principal */
+  .menu-container{
+    margin-top: 0;                 /* quitamos empuje manual */
+    min-height: calc(100vh - 64px);/* 64px ≈ altura nav */
+    
+    display: flex;
+    align-items: center;           /* 🔥 centrado vertical */
+  }
+
+  /* Asegurar que el grid no se estire raro */
+  .menu-container > .row{
+    width: 100%;
+  }
+
+}

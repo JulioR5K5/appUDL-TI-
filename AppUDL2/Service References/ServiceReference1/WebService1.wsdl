@@ -1,0 +1,1898 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:mime="http://schemas.xmlsoap.org/wsdl/mime/" xmlns:tns="http://tempuri.org/" xmlns:s="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:tm="http://microsoft.com/wsdl/mime/textMatching/" xmlns:http="http://schemas.xmlsoap.org/wsdl/http/" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <s:schema elementFormDefault="qualified" targetNamespace="http://tempuri.org/">
+      <s:element name="HelloWorld">
+        <s:complexType />
+      </s:element>
+      <s:element name="HelloWorldResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="HelloWorldResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerSiguienteNoEquipo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerSiguienteNoEquipoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerSiguienteNoEquipoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RegistrarNuevoEquipo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="no_equipo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="etq_equipo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="modelo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="no_serie" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="id_status" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="correo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RegistrarNuevoEquipoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="RegistrarNuevoEquipoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MuestraOpcionesStatus">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="MuestraOpcionesStatusResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="MuestraOpcionesStatusResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerEquipos">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerEquiposResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerEquiposResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerDatosAlumno">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="matricula" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="id_equipo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerDatosAlumnoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerDatosAlumnoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PrestamoDeEquipo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="idEquipo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="matricula" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="idAdmin" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="PrestamoDeEquipoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="PrestamoDeEquipoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerDatosCompletosPorMatricula">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="matricula" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="correo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerDatosCompletosPorMatriculaResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerDatosCompletosPorMatriculaResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="AlumnosConEquiposAsignados">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="AlumnosConEquiposAsignadosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="AlumnosConEquiposAsignadosResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="IngresarRegistroDevolucion">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="idAdmin" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="idAlumno" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="idEquipo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="IngresarRegistroDevolucionResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="IngresarRegistroDevolucionResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="generarDatosParaGraficas">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="generarDatosParaGraficasResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="generarDatosParaGraficasResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="tiempoUsoEquipos">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="tiempoUsoEquiposResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="tiempoUsoEquiposResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="tiempoUsoEquiposFiltrado">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="equipoFiltro" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fechaInicio" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fechaFin" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="tiempoUsoEquiposFiltradoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="tiempoUsoEquiposFiltradoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="alumnosConmasPrestamos">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="alumnosConmasPrestamosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="alumnosConmasPrestamosResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="alumnosConmasPrestamosFiltro">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="fechaInicio" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fechaFin" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="alumnosConmasPrestamosFiltroResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="alumnosConmasPrestamosFiltroResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="equiposMasPrestados">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="equiposMasPrestadosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="equiposMasPrestadosResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="equiposMasPrestadosFiltro">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="fechaInicio" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fechaFin" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="equiposMasPrestadosFiltroResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="equiposMasPrestadosFiltroResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="obtenerEquiposConfiguracion">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="obtenerEquiposConfiguracionResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="obtenerEquiposConfiguracionResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="obtenerDatosEquipoCompleto">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="id_equipo" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="nombreAdmin" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="correo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="obtenerDatosEquipoCompletoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="obtenerDatosEquipoCompletoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CambiarStatusEquipo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="id_equipo" type="s:int" />
+            <s:element minOccurs="1" maxOccurs="1" name="id_status" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="correo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="CambiarStatusEquipoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="CambiarStatusEquipoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ActualizarInformaciondelEquipo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="id_equipo" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="etq_equipo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="modelo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="no_serie" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="correo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ActualizarInformaciondelEquipoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ActualizarInformaciondelEquipoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerHistorialEquipo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="id_equipo" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerHistorialEquipoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerHistorialEquipoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BuscarHistorialEquipoPorFechas">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="id_equipo" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="fechaInicio" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fechaFin" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="BuscarHistorialEquipoPorFechasResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="BuscarHistorialEquipoPorFechasResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="extraerEqParaEliminacion">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="nom" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="email" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="extraerEqParaEliminacionResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="extraerEqParaEliminacionResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ElimincaciondeEquipo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="id_equipo" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="email" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ElimincaciondeEquipoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ElimincaciondeEquipoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="devolucionPorTabsMuestraModal">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="matricula" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="correo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="devolucionPorTabsMuestraModalResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="devolucionPorTabsMuestraModalResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerEquiposEliminados">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerEquiposEliminadosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerEquiposEliminadosResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerDatosEquipoEliminado">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="1" maxOccurs="1" name="id_equipo" type="s:int" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerDatosEquipoEliminadoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerDatosEquipoEliminadoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerAlumnosActivos">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerAlumnosActivosResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerAlumnosActivosResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RegistrarBloqueoAlumno">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id_alumno" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="id_user" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fe_bloq" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fe_desbloc" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="day_block" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="descrip_block" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RegistrarBloqueoAlumnoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="RegistrarBloqueoAlumnoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerUltimoBloqueoAlumno">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id_alumno" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerUltimoBloqueoAlumnoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerUltimoBloqueoAlumnoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DesbloquearAlumnoAntesDeTiempo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id_alumno" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="id_user" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fec_problock" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fec_prodesblock" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="fe_desbloqueado" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="descripcion_desblock" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DesbloquearAlumnoAntesDeTiempoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DesbloquearAlumnoAntesDeTiempoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ActualizarDiasBloqueado">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ActualizarDiasBloqueadoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ActualizarDiasBloqueadoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DesbloquearAlumnosAutomaticamente">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="DesbloquearAlumnosAutomaticamenteResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="DesbloquearAlumnosAutomaticamenteResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerEquiposDisponibles">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerEquiposDisponiblesResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerEquiposDisponiblesResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerDatosEquipoSeleccionado">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id_equipo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerDatosEquipoSeleccionadoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerDatosEquipoSeleccionadoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RegistrarAsignacionEquipo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id_equipo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="id_admin" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="id_alumno" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RegistrarAsignacionEquipoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="RegistrarAsignacionEquipoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RegistrarDesasignacionEquipo">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id_equipo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="id_admin" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="id_alumno" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="RegistrarDesasignacionEquipoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="RegistrarDesasignacionEquipoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerHistorialPrestamosAlumno">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id_alumno" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerHistorialPrestamosAlumnoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerHistorialPrestamosAlumnoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerHistorialDevolucionesAlumno">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id_alumno" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerHistorialDevolucionesAlumnoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerHistorialDevolucionesAlumnoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerHistorialBloqueosAlumno">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id_alumno" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerHistorialBloqueosAlumnoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerHistorialBloqueosAlumnoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerHistorialDesbloqueosAlumno">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="id_alumno" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerHistorialDesbloqueosAlumnoResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerHistorialDesbloqueosAlumnoResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerDatosUsuario">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="Nombre" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="Correo" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="ImagenUrl" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="UsuarioAutenticado" type="s:string" />
+            <s:element minOccurs="0" maxOccurs="1" name="token" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+      <s:element name="ObtenerDatosUsuarioResponse">
+        <s:complexType>
+          <s:sequence>
+            <s:element minOccurs="0" maxOccurs="1" name="ObtenerDatosUsuarioResult" type="s:string" />
+          </s:sequence>
+        </s:complexType>
+      </s:element>
+    </s:schema>
+  </wsdl:types>
+  <wsdl:message name="HelloWorldSoapIn">
+    <wsdl:part name="parameters" element="tns:HelloWorld" />
+  </wsdl:message>
+  <wsdl:message name="HelloWorldSoapOut">
+    <wsdl:part name="parameters" element="tns:HelloWorldResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerSiguienteNoEquipoSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerSiguienteNoEquipo" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerSiguienteNoEquipoSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerSiguienteNoEquipoResponse" />
+  </wsdl:message>
+  <wsdl:message name="RegistrarNuevoEquipoSoapIn">
+    <wsdl:part name="parameters" element="tns:RegistrarNuevoEquipo" />
+  </wsdl:message>
+  <wsdl:message name="RegistrarNuevoEquipoSoapOut">
+    <wsdl:part name="parameters" element="tns:RegistrarNuevoEquipoResponse" />
+  </wsdl:message>
+  <wsdl:message name="MuestraOpcionesStatusSoapIn">
+    <wsdl:part name="parameters" element="tns:MuestraOpcionesStatus" />
+  </wsdl:message>
+  <wsdl:message name="MuestraOpcionesStatusSoapOut">
+    <wsdl:part name="parameters" element="tns:MuestraOpcionesStatusResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerEquiposSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerEquipos" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerEquiposSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerEquiposResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerDatosAlumnoSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerDatosAlumno" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerDatosAlumnoSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerDatosAlumnoResponse" />
+  </wsdl:message>
+  <wsdl:message name="PrestamoDeEquipoSoapIn">
+    <wsdl:part name="parameters" element="tns:PrestamoDeEquipo" />
+  </wsdl:message>
+  <wsdl:message name="PrestamoDeEquipoSoapOut">
+    <wsdl:part name="parameters" element="tns:PrestamoDeEquipoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerDatosCompletosPorMatriculaSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerDatosCompletosPorMatricula" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerDatosCompletosPorMatriculaSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerDatosCompletosPorMatriculaResponse" />
+  </wsdl:message>
+  <wsdl:message name="AlumnosConEquiposAsignadosSoapIn">
+    <wsdl:part name="parameters" element="tns:AlumnosConEquiposAsignados" />
+  </wsdl:message>
+  <wsdl:message name="AlumnosConEquiposAsignadosSoapOut">
+    <wsdl:part name="parameters" element="tns:AlumnosConEquiposAsignadosResponse" />
+  </wsdl:message>
+  <wsdl:message name="IngresarRegistroDevolucionSoapIn">
+    <wsdl:part name="parameters" element="tns:IngresarRegistroDevolucion" />
+  </wsdl:message>
+  <wsdl:message name="IngresarRegistroDevolucionSoapOut">
+    <wsdl:part name="parameters" element="tns:IngresarRegistroDevolucionResponse" />
+  </wsdl:message>
+  <wsdl:message name="generarDatosParaGraficasSoapIn">
+    <wsdl:part name="parameters" element="tns:generarDatosParaGraficas" />
+  </wsdl:message>
+  <wsdl:message name="generarDatosParaGraficasSoapOut">
+    <wsdl:part name="parameters" element="tns:generarDatosParaGraficasResponse" />
+  </wsdl:message>
+  <wsdl:message name="tiempoUsoEquiposSoapIn">
+    <wsdl:part name="parameters" element="tns:tiempoUsoEquipos" />
+  </wsdl:message>
+  <wsdl:message name="tiempoUsoEquiposSoapOut">
+    <wsdl:part name="parameters" element="tns:tiempoUsoEquiposResponse" />
+  </wsdl:message>
+  <wsdl:message name="tiempoUsoEquiposFiltradoSoapIn">
+    <wsdl:part name="parameters" element="tns:tiempoUsoEquiposFiltrado" />
+  </wsdl:message>
+  <wsdl:message name="tiempoUsoEquiposFiltradoSoapOut">
+    <wsdl:part name="parameters" element="tns:tiempoUsoEquiposFiltradoResponse" />
+  </wsdl:message>
+  <wsdl:message name="alumnosConmasPrestamosSoapIn">
+    <wsdl:part name="parameters" element="tns:alumnosConmasPrestamos" />
+  </wsdl:message>
+  <wsdl:message name="alumnosConmasPrestamosSoapOut">
+    <wsdl:part name="parameters" element="tns:alumnosConmasPrestamosResponse" />
+  </wsdl:message>
+  <wsdl:message name="alumnosConmasPrestamosFiltroSoapIn">
+    <wsdl:part name="parameters" element="tns:alumnosConmasPrestamosFiltro" />
+  </wsdl:message>
+  <wsdl:message name="alumnosConmasPrestamosFiltroSoapOut">
+    <wsdl:part name="parameters" element="tns:alumnosConmasPrestamosFiltroResponse" />
+  </wsdl:message>
+  <wsdl:message name="equiposMasPrestadosSoapIn">
+    <wsdl:part name="parameters" element="tns:equiposMasPrestados" />
+  </wsdl:message>
+  <wsdl:message name="equiposMasPrestadosSoapOut">
+    <wsdl:part name="parameters" element="tns:equiposMasPrestadosResponse" />
+  </wsdl:message>
+  <wsdl:message name="equiposMasPrestadosFiltroSoapIn">
+    <wsdl:part name="parameters" element="tns:equiposMasPrestadosFiltro" />
+  </wsdl:message>
+  <wsdl:message name="equiposMasPrestadosFiltroSoapOut">
+    <wsdl:part name="parameters" element="tns:equiposMasPrestadosFiltroResponse" />
+  </wsdl:message>
+  <wsdl:message name="obtenerEquiposConfiguracionSoapIn">
+    <wsdl:part name="parameters" element="tns:obtenerEquiposConfiguracion" />
+  </wsdl:message>
+  <wsdl:message name="obtenerEquiposConfiguracionSoapOut">
+    <wsdl:part name="parameters" element="tns:obtenerEquiposConfiguracionResponse" />
+  </wsdl:message>
+  <wsdl:message name="obtenerDatosEquipoCompletoSoapIn">
+    <wsdl:part name="parameters" element="tns:obtenerDatosEquipoCompleto" />
+  </wsdl:message>
+  <wsdl:message name="obtenerDatosEquipoCompletoSoapOut">
+    <wsdl:part name="parameters" element="tns:obtenerDatosEquipoCompletoResponse" />
+  </wsdl:message>
+  <wsdl:message name="CambiarStatusEquipoSoapIn">
+    <wsdl:part name="parameters" element="tns:CambiarStatusEquipo" />
+  </wsdl:message>
+  <wsdl:message name="CambiarStatusEquipoSoapOut">
+    <wsdl:part name="parameters" element="tns:CambiarStatusEquipoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarInformaciondelEquipoSoapIn">
+    <wsdl:part name="parameters" element="tns:ActualizarInformaciondelEquipo" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarInformaciondelEquipoSoapOut">
+    <wsdl:part name="parameters" element="tns:ActualizarInformaciondelEquipoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerHistorialEquipoSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerHistorialEquipo" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerHistorialEquipoSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerHistorialEquipoResponse" />
+  </wsdl:message>
+  <wsdl:message name="BuscarHistorialEquipoPorFechasSoapIn">
+    <wsdl:part name="parameters" element="tns:BuscarHistorialEquipoPorFechas" />
+  </wsdl:message>
+  <wsdl:message name="BuscarHistorialEquipoPorFechasSoapOut">
+    <wsdl:part name="parameters" element="tns:BuscarHistorialEquipoPorFechasResponse" />
+  </wsdl:message>
+  <wsdl:message name="extraerEqParaEliminacionSoapIn">
+    <wsdl:part name="parameters" element="tns:extraerEqParaEliminacion" />
+  </wsdl:message>
+  <wsdl:message name="extraerEqParaEliminacionSoapOut">
+    <wsdl:part name="parameters" element="tns:extraerEqParaEliminacionResponse" />
+  </wsdl:message>
+  <wsdl:message name="ElimincaciondeEquipoSoapIn">
+    <wsdl:part name="parameters" element="tns:ElimincaciondeEquipo" />
+  </wsdl:message>
+  <wsdl:message name="ElimincaciondeEquipoSoapOut">
+    <wsdl:part name="parameters" element="tns:ElimincaciondeEquipoResponse" />
+  </wsdl:message>
+  <wsdl:message name="devolucionPorTabsMuestraModalSoapIn">
+    <wsdl:part name="parameters" element="tns:devolucionPorTabsMuestraModal" />
+  </wsdl:message>
+  <wsdl:message name="devolucionPorTabsMuestraModalSoapOut">
+    <wsdl:part name="parameters" element="tns:devolucionPorTabsMuestraModalResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerEquiposEliminadosSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerEquiposEliminados" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerEquiposEliminadosSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerEquiposEliminadosResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerDatosEquipoEliminadoSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerDatosEquipoEliminado" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerDatosEquipoEliminadoSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerDatosEquipoEliminadoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerAlumnosActivosSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerAlumnosActivos" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerAlumnosActivosSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerAlumnosActivosResponse" />
+  </wsdl:message>
+  <wsdl:message name="RegistrarBloqueoAlumnoSoapIn">
+    <wsdl:part name="parameters" element="tns:RegistrarBloqueoAlumno" />
+  </wsdl:message>
+  <wsdl:message name="RegistrarBloqueoAlumnoSoapOut">
+    <wsdl:part name="parameters" element="tns:RegistrarBloqueoAlumnoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerUltimoBloqueoAlumnoSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerUltimoBloqueoAlumno" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerUltimoBloqueoAlumnoSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerUltimoBloqueoAlumnoResponse" />
+  </wsdl:message>
+  <wsdl:message name="DesbloquearAlumnoAntesDeTiempoSoapIn">
+    <wsdl:part name="parameters" element="tns:DesbloquearAlumnoAntesDeTiempo" />
+  </wsdl:message>
+  <wsdl:message name="DesbloquearAlumnoAntesDeTiempoSoapOut">
+    <wsdl:part name="parameters" element="tns:DesbloquearAlumnoAntesDeTiempoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarDiasBloqueadoSoapIn">
+    <wsdl:part name="parameters" element="tns:ActualizarDiasBloqueado" />
+  </wsdl:message>
+  <wsdl:message name="ActualizarDiasBloqueadoSoapOut">
+    <wsdl:part name="parameters" element="tns:ActualizarDiasBloqueadoResponse" />
+  </wsdl:message>
+  <wsdl:message name="DesbloquearAlumnosAutomaticamenteSoapIn">
+    <wsdl:part name="parameters" element="tns:DesbloquearAlumnosAutomaticamente" />
+  </wsdl:message>
+  <wsdl:message name="DesbloquearAlumnosAutomaticamenteSoapOut">
+    <wsdl:part name="parameters" element="tns:DesbloquearAlumnosAutomaticamenteResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerEquiposDisponiblesSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerEquiposDisponibles" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerEquiposDisponiblesSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerEquiposDisponiblesResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerDatosEquipoSeleccionadoSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerDatosEquipoSeleccionado" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerDatosEquipoSeleccionadoSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerDatosEquipoSeleccionadoResponse" />
+  </wsdl:message>
+  <wsdl:message name="RegistrarAsignacionEquipoSoapIn">
+    <wsdl:part name="parameters" element="tns:RegistrarAsignacionEquipo" />
+  </wsdl:message>
+  <wsdl:message name="RegistrarAsignacionEquipoSoapOut">
+    <wsdl:part name="parameters" element="tns:RegistrarAsignacionEquipoResponse" />
+  </wsdl:message>
+  <wsdl:message name="RegistrarDesasignacionEquipoSoapIn">
+    <wsdl:part name="parameters" element="tns:RegistrarDesasignacionEquipo" />
+  </wsdl:message>
+  <wsdl:message name="RegistrarDesasignacionEquipoSoapOut">
+    <wsdl:part name="parameters" element="tns:RegistrarDesasignacionEquipoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerHistorialPrestamosAlumnoSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerHistorialPrestamosAlumno" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerHistorialPrestamosAlumnoSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerHistorialPrestamosAlumnoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerHistorialDevolucionesAlumnoSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerHistorialDevolucionesAlumno" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerHistorialDevolucionesAlumnoSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerHistorialDevolucionesAlumnoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerHistorialBloqueosAlumnoSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerHistorialBloqueosAlumno" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerHistorialBloqueosAlumnoSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerHistorialBloqueosAlumnoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerHistorialDesbloqueosAlumnoSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerHistorialDesbloqueosAlumno" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerHistorialDesbloqueosAlumnoSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerHistorialDesbloqueosAlumnoResponse" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerDatosUsuarioSoapIn">
+    <wsdl:part name="parameters" element="tns:ObtenerDatosUsuario" />
+  </wsdl:message>
+  <wsdl:message name="ObtenerDatosUsuarioSoapOut">
+    <wsdl:part name="parameters" element="tns:ObtenerDatosUsuarioResponse" />
+  </wsdl:message>
+  <wsdl:portType name="WebService1Soap">
+    <wsdl:operation name="HelloWorld">
+      <wsdl:input message="tns:HelloWorldSoapIn" />
+      <wsdl:output message="tns:HelloWorldSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerSiguienteNoEquipo">
+      <wsdl:input message="tns:ObtenerSiguienteNoEquipoSoapIn" />
+      <wsdl:output message="tns:ObtenerSiguienteNoEquipoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RegistrarNuevoEquipo">
+      <wsdl:input message="tns:RegistrarNuevoEquipoSoapIn" />
+      <wsdl:output message="tns:RegistrarNuevoEquipoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="MuestraOpcionesStatus">
+      <wsdl:input message="tns:MuestraOpcionesStatusSoapIn" />
+      <wsdl:output message="tns:MuestraOpcionesStatusSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerEquipos">
+      <wsdl:input message="tns:ObtenerEquiposSoapIn" />
+      <wsdl:output message="tns:ObtenerEquiposSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDatosAlumno">
+      <wsdl:input message="tns:ObtenerDatosAlumnoSoapIn" />
+      <wsdl:output message="tns:ObtenerDatosAlumnoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="PrestamoDeEquipo">
+      <wsdl:input message="tns:PrestamoDeEquipoSoapIn" />
+      <wsdl:output message="tns:PrestamoDeEquipoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDatosCompletosPorMatricula">
+      <wsdl:input message="tns:ObtenerDatosCompletosPorMatriculaSoapIn" />
+      <wsdl:output message="tns:ObtenerDatosCompletosPorMatriculaSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="AlumnosConEquiposAsignados">
+      <wsdl:input message="tns:AlumnosConEquiposAsignadosSoapIn" />
+      <wsdl:output message="tns:AlumnosConEquiposAsignadosSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="IngresarRegistroDevolucion">
+      <wsdl:input message="tns:IngresarRegistroDevolucionSoapIn" />
+      <wsdl:output message="tns:IngresarRegistroDevolucionSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="generarDatosParaGraficas">
+      <wsdl:input message="tns:generarDatosParaGraficasSoapIn" />
+      <wsdl:output message="tns:generarDatosParaGraficasSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="tiempoUsoEquipos">
+      <wsdl:input message="tns:tiempoUsoEquiposSoapIn" />
+      <wsdl:output message="tns:tiempoUsoEquiposSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="tiempoUsoEquiposFiltrado">
+      <wsdl:input message="tns:tiempoUsoEquiposFiltradoSoapIn" />
+      <wsdl:output message="tns:tiempoUsoEquiposFiltradoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="alumnosConmasPrestamos">
+      <wsdl:input message="tns:alumnosConmasPrestamosSoapIn" />
+      <wsdl:output message="tns:alumnosConmasPrestamosSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="alumnosConmasPrestamosFiltro">
+      <wsdl:input message="tns:alumnosConmasPrestamosFiltroSoapIn" />
+      <wsdl:output message="tns:alumnosConmasPrestamosFiltroSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="equiposMasPrestados">
+      <wsdl:input message="tns:equiposMasPrestadosSoapIn" />
+      <wsdl:output message="tns:equiposMasPrestadosSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="equiposMasPrestadosFiltro">
+      <wsdl:input message="tns:equiposMasPrestadosFiltroSoapIn" />
+      <wsdl:output message="tns:equiposMasPrestadosFiltroSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="obtenerEquiposConfiguracion">
+      <wsdl:input message="tns:obtenerEquiposConfiguracionSoapIn" />
+      <wsdl:output message="tns:obtenerEquiposConfiguracionSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="obtenerDatosEquipoCompleto">
+      <wsdl:input message="tns:obtenerDatosEquipoCompletoSoapIn" />
+      <wsdl:output message="tns:obtenerDatosEquipoCompletoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="CambiarStatusEquipo">
+      <wsdl:input message="tns:CambiarStatusEquipoSoapIn" />
+      <wsdl:output message="tns:CambiarStatusEquipoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarInformaciondelEquipo">
+      <wsdl:input message="tns:ActualizarInformaciondelEquipoSoapIn" />
+      <wsdl:output message="tns:ActualizarInformaciondelEquipoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerHistorialEquipo">
+      <wsdl:input message="tns:ObtenerHistorialEquipoSoapIn" />
+      <wsdl:output message="tns:ObtenerHistorialEquipoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="BuscarHistorialEquipoPorFechas">
+      <wsdl:input message="tns:BuscarHistorialEquipoPorFechasSoapIn" />
+      <wsdl:output message="tns:BuscarHistorialEquipoPorFechasSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="extraerEqParaEliminacion">
+      <wsdl:input message="tns:extraerEqParaEliminacionSoapIn" />
+      <wsdl:output message="tns:extraerEqParaEliminacionSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ElimincaciondeEquipo">
+      <wsdl:input message="tns:ElimincaciondeEquipoSoapIn" />
+      <wsdl:output message="tns:ElimincaciondeEquipoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="devolucionPorTabsMuestraModal">
+      <wsdl:input message="tns:devolucionPorTabsMuestraModalSoapIn" />
+      <wsdl:output message="tns:devolucionPorTabsMuestraModalSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerEquiposEliminados">
+      <wsdl:input message="tns:ObtenerEquiposEliminadosSoapIn" />
+      <wsdl:output message="tns:ObtenerEquiposEliminadosSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDatosEquipoEliminado">
+      <wsdl:input message="tns:ObtenerDatosEquipoEliminadoSoapIn" />
+      <wsdl:output message="tns:ObtenerDatosEquipoEliminadoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerAlumnosActivos">
+      <wsdl:input message="tns:ObtenerAlumnosActivosSoapIn" />
+      <wsdl:output message="tns:ObtenerAlumnosActivosSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RegistrarBloqueoAlumno">
+      <wsdl:input message="tns:RegistrarBloqueoAlumnoSoapIn" />
+      <wsdl:output message="tns:RegistrarBloqueoAlumnoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerUltimoBloqueoAlumno">
+      <wsdl:input message="tns:ObtenerUltimoBloqueoAlumnoSoapIn" />
+      <wsdl:output message="tns:ObtenerUltimoBloqueoAlumnoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DesbloquearAlumnoAntesDeTiempo">
+      <wsdl:input message="tns:DesbloquearAlumnoAntesDeTiempoSoapIn" />
+      <wsdl:output message="tns:DesbloquearAlumnoAntesDeTiempoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarDiasBloqueado">
+      <wsdl:input message="tns:ActualizarDiasBloqueadoSoapIn" />
+      <wsdl:output message="tns:ActualizarDiasBloqueadoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="DesbloquearAlumnosAutomaticamente">
+      <wsdl:input message="tns:DesbloquearAlumnosAutomaticamenteSoapIn" />
+      <wsdl:output message="tns:DesbloquearAlumnosAutomaticamenteSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerEquiposDisponibles">
+      <wsdl:input message="tns:ObtenerEquiposDisponiblesSoapIn" />
+      <wsdl:output message="tns:ObtenerEquiposDisponiblesSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDatosEquipoSeleccionado">
+      <wsdl:input message="tns:ObtenerDatosEquipoSeleccionadoSoapIn" />
+      <wsdl:output message="tns:ObtenerDatosEquipoSeleccionadoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RegistrarAsignacionEquipo">
+      <wsdl:input message="tns:RegistrarAsignacionEquipoSoapIn" />
+      <wsdl:output message="tns:RegistrarAsignacionEquipoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="RegistrarDesasignacionEquipo">
+      <wsdl:input message="tns:RegistrarDesasignacionEquipoSoapIn" />
+      <wsdl:output message="tns:RegistrarDesasignacionEquipoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerHistorialPrestamosAlumno">
+      <wsdl:input message="tns:ObtenerHistorialPrestamosAlumnoSoapIn" />
+      <wsdl:output message="tns:ObtenerHistorialPrestamosAlumnoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerHistorialDevolucionesAlumno">
+      <wsdl:input message="tns:ObtenerHistorialDevolucionesAlumnoSoapIn" />
+      <wsdl:output message="tns:ObtenerHistorialDevolucionesAlumnoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerHistorialBloqueosAlumno">
+      <wsdl:input message="tns:ObtenerHistorialBloqueosAlumnoSoapIn" />
+      <wsdl:output message="tns:ObtenerHistorialBloqueosAlumnoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerHistorialDesbloqueosAlumno">
+      <wsdl:input message="tns:ObtenerHistorialDesbloqueosAlumnoSoapIn" />
+      <wsdl:output message="tns:ObtenerHistorialDesbloqueosAlumnoSoapOut" />
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDatosUsuario">
+      <wsdl:input message="tns:ObtenerDatosUsuarioSoapIn" />
+      <wsdl:output message="tns:ObtenerDatosUsuarioSoapOut" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="WebService1Soap" type="tns:WebService1Soap">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="HelloWorld">
+      <soap:operation soapAction="http://tempuri.org/HelloWorld" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerSiguienteNoEquipo">
+      <soap:operation soapAction="http://tempuri.org/ObtenerSiguienteNoEquipo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RegistrarNuevoEquipo">
+      <soap:operation soapAction="http://tempuri.org/RegistrarNuevoEquipo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MuestraOpcionesStatus">
+      <soap:operation soapAction="http://tempuri.org/MuestraOpcionesStatus" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerEquipos">
+      <soap:operation soapAction="http://tempuri.org/ObtenerEquipos" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDatosAlumno">
+      <soap:operation soapAction="http://tempuri.org/ObtenerDatosAlumno" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PrestamoDeEquipo">
+      <soap:operation soapAction="http://tempuri.org/PrestamoDeEquipo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDatosCompletosPorMatricula">
+      <soap:operation soapAction="http://tempuri.org/ObtenerDatosCompletosPorMatricula" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AlumnosConEquiposAsignados">
+      <soap:operation soapAction="http://tempuri.org/AlumnosConEquiposAsignados" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="IngresarRegistroDevolucion">
+      <soap:operation soapAction="http://tempuri.org/IngresarRegistroDevolucion" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="generarDatosParaGraficas">
+      <soap:operation soapAction="http://tempuri.org/generarDatosParaGraficas" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="tiempoUsoEquipos">
+      <soap:operation soapAction="http://tempuri.org/tiempoUsoEquipos" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="tiempoUsoEquiposFiltrado">
+      <soap:operation soapAction="http://tempuri.org/tiempoUsoEquiposFiltrado" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="alumnosConmasPrestamos">
+      <soap:operation soapAction="http://tempuri.org/alumnosConmasPrestamos" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="alumnosConmasPrestamosFiltro">
+      <soap:operation soapAction="http://tempuri.org/alumnosConmasPrestamosFiltro" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="equiposMasPrestados">
+      <soap:operation soapAction="http://tempuri.org/equiposMasPrestados" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="equiposMasPrestadosFiltro">
+      <soap:operation soapAction="http://tempuri.org/equiposMasPrestadosFiltro" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="obtenerEquiposConfiguracion">
+      <soap:operation soapAction="http://tempuri.org/obtenerEquiposConfiguracion" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="obtenerDatosEquipoCompleto">
+      <soap:operation soapAction="http://tempuri.org/obtenerDatosEquipoCompleto" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CambiarStatusEquipo">
+      <soap:operation soapAction="http://tempuri.org/CambiarStatusEquipo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarInformaciondelEquipo">
+      <soap:operation soapAction="http://tempuri.org/ActualizarInformaciondelEquipo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerHistorialEquipo">
+      <soap:operation soapAction="http://tempuri.org/ObtenerHistorialEquipo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BuscarHistorialEquipoPorFechas">
+      <soap:operation soapAction="http://tempuri.org/BuscarHistorialEquipoPorFechas" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="extraerEqParaEliminacion">
+      <soap:operation soapAction="http://tempuri.org/extraerEqParaEliminacion" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ElimincaciondeEquipo">
+      <soap:operation soapAction="http://tempuri.org/ElimincaciondeEquipo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="devolucionPorTabsMuestraModal">
+      <soap:operation soapAction="http://tempuri.org/devolucionPorTabsMuestraModal" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerEquiposEliminados">
+      <soap:operation soapAction="http://tempuri.org/ObtenerEquiposEliminados" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDatosEquipoEliminado">
+      <soap:operation soapAction="http://tempuri.org/ObtenerDatosEquipoEliminado" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerAlumnosActivos">
+      <soap:operation soapAction="http://tempuri.org/ObtenerAlumnosActivos" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RegistrarBloqueoAlumno">
+      <soap:operation soapAction="http://tempuri.org/RegistrarBloqueoAlumno" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerUltimoBloqueoAlumno">
+      <soap:operation soapAction="http://tempuri.org/ObtenerUltimoBloqueoAlumno" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DesbloquearAlumnoAntesDeTiempo">
+      <soap:operation soapAction="http://tempuri.org/DesbloquearAlumnoAntesDeTiempo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarDiasBloqueado">
+      <soap:operation soapAction="http://tempuri.org/ActualizarDiasBloqueado" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DesbloquearAlumnosAutomaticamente">
+      <soap:operation soapAction="http://tempuri.org/DesbloquearAlumnosAutomaticamente" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerEquiposDisponibles">
+      <soap:operation soapAction="http://tempuri.org/ObtenerEquiposDisponibles" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDatosEquipoSeleccionado">
+      <soap:operation soapAction="http://tempuri.org/ObtenerDatosEquipoSeleccionado" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RegistrarAsignacionEquipo">
+      <soap:operation soapAction="http://tempuri.org/RegistrarAsignacionEquipo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RegistrarDesasignacionEquipo">
+      <soap:operation soapAction="http://tempuri.org/RegistrarDesasignacionEquipo" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerHistorialPrestamosAlumno">
+      <soap:operation soapAction="http://tempuri.org/ObtenerHistorialPrestamosAlumno" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerHistorialDevolucionesAlumno">
+      <soap:operation soapAction="http://tempuri.org/ObtenerHistorialDevolucionesAlumno" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerHistorialBloqueosAlumno">
+      <soap:operation soapAction="http://tempuri.org/ObtenerHistorialBloqueosAlumno" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerHistorialDesbloqueosAlumno">
+      <soap:operation soapAction="http://tempuri.org/ObtenerHistorialDesbloqueosAlumno" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDatosUsuario">
+      <soap:operation soapAction="http://tempuri.org/ObtenerDatosUsuario" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:binding name="WebService1Soap12" type="tns:WebService1Soap">
+    <soap12:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="HelloWorld">
+      <soap12:operation soapAction="http://tempuri.org/HelloWorld" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerSiguienteNoEquipo">
+      <soap12:operation soapAction="http://tempuri.org/ObtenerSiguienteNoEquipo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RegistrarNuevoEquipo">
+      <soap12:operation soapAction="http://tempuri.org/RegistrarNuevoEquipo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MuestraOpcionesStatus">
+      <soap12:operation soapAction="http://tempuri.org/MuestraOpcionesStatus" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerEquipos">
+      <soap12:operation soapAction="http://tempuri.org/ObtenerEquipos" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDatosAlumno">
+      <soap12:operation soapAction="http://tempuri.org/ObtenerDatosAlumno" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="PrestamoDeEquipo">
+      <soap12:operation soapAction="http://tempuri.org/PrestamoDeEquipo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDatosCompletosPorMatricula">
+      <soap12:operation soapAction="http://tempuri.org/ObtenerDatosCompletosPorMatricula" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AlumnosConEquiposAsignados">
+      <soap12:operation soapAction="http://tempuri.org/AlumnosConEquiposAsignados" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="IngresarRegistroDevolucion">
+      <soap12:operation soapAction="http://tempuri.org/IngresarRegistroDevolucion" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="generarDatosParaGraficas">
+      <soap12:operation soapAction="http://tempuri.org/generarDatosParaGraficas" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="tiempoUsoEquipos">
+      <soap12:operation soapAction="http://tempuri.org/tiempoUsoEquipos" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="tiempoUsoEquiposFiltrado">
+      <soap12:operation soapAction="http://tempuri.org/tiempoUsoEquiposFiltrado" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="alumnosConmasPrestamos">
+      <soap12:operation soapAction="http://tempuri.org/alumnosConmasPrestamos" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="alumnosConmasPrestamosFiltro">
+      <soap12:operation soapAction="http://tempuri.org/alumnosConmasPrestamosFiltro" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="equiposMasPrestados">
+      <soap12:operation soapAction="http://tempuri.org/equiposMasPrestados" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="equiposMasPrestadosFiltro">
+      <soap12:operation soapAction="http://tempuri.org/equiposMasPrestadosFiltro" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="obtenerEquiposConfiguracion">
+      <soap12:operation soapAction="http://tempuri.org/obtenerEquiposConfiguracion" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="obtenerDatosEquipoCompleto">
+      <soap12:operation soapAction="http://tempuri.org/obtenerDatosEquipoCompleto" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CambiarStatusEquipo">
+      <soap12:operation soapAction="http://tempuri.org/CambiarStatusEquipo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarInformaciondelEquipo">
+      <soap12:operation soapAction="http://tempuri.org/ActualizarInformaciondelEquipo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerHistorialEquipo">
+      <soap12:operation soapAction="http://tempuri.org/ObtenerHistorialEquipo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="BuscarHistorialEquipoPorFechas">
+      <soap12:operation soapAction="http://tempuri.org/BuscarHistorialEquipoPorFechas" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="extraerEqParaEliminacion">
+      <soap12:operation soapAction="http://tempuri.org/extraerEqParaEliminacion" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ElimincaciondeEquipo">
+      <soap12:operation soapAction="http://tempuri.org/ElimincaciondeEquipo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="devolucionPorTabsMuestraModal">
+      <soap12:operation soapAction="http://tempuri.org/devolucionPorTabsMuestraModal" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerEquiposEliminados">
+      <soap12:operation soapAction="http://tempuri.org/ObtenerEquiposEliminados" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDatosEquipoEliminado">
+      <soap12:operation soapAction="http://tempuri.org/ObtenerDatosEquipoEliminado" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerAlumnosActivos">
+      <soap12:operation soapAction="http://tempuri.org/ObtenerAlumnosActivos" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RegistrarBloqueoAlumno">
+      <soap12:operation soapAction="http://tempuri.org/RegistrarBloqueoAlumno" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerUltimoBloqueoAlumno">
+      <soap12:operation soapAction="http://tempuri.org/ObtenerUltimoBloqueoAlumno" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DesbloquearAlumnoAntesDeTiempo">
+      <soap12:operation soapAction="http://tempuri.org/DesbloquearAlumnoAntesDeTiempo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ActualizarDiasBloqueado">
+      <soap12:operation soapAction="http://tempuri.org/ActualizarDiasBloqueado" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DesbloquearAlumnosAutomaticamente">
+      <soap12:operation soapAction="http://tempuri.org/DesbloquearAlumnosAutomaticamente" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerEquiposDisponibles">
+      <soap12:operation soapAction="http://tempuri.org/ObtenerEquiposDisponibles" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDatosEquipoSeleccionado">
+      <soap12:operation soapAction="http://tempuri.org/ObtenerDatosEquipoSeleccionado" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RegistrarAsignacionEquipo">
+      <soap12:operation soapAction="http://tempuri.org/RegistrarAsignacionEquipo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="RegistrarDesasignacionEquipo">
+      <soap12:operation soapAction="http://tempuri.org/RegistrarDesasignacionEquipo" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerHistorialPrestamosAlumno">
+      <soap12:operation soapAction="http://tempuri.org/ObtenerHistorialPrestamosAlumno" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerHistorialDevolucionesAlumno">
+      <soap12:operation soapAction="http://tempuri.org/ObtenerHistorialDevolucionesAlumno" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerHistorialBloqueosAlumno">
+      <soap12:operation soapAction="http://tempuri.org/ObtenerHistorialBloqueosAlumno" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerHistorialDesbloqueosAlumno">
+      <soap12:operation soapAction="http://tempuri.org/ObtenerHistorialDesbloqueosAlumno" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="ObtenerDatosUsuario">
+      <soap12:operation soapAction="http://tempuri.org/ObtenerDatosUsuario" style="document" />
+      <wsdl:input>
+        <soap12:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap12:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="WebService1">
+    <wsdl:port name="WebService1Soap" binding="tns:WebService1Soap">
+      <soap:address location="http://aggcontacto.somee.com/WebService1.asmx" />
+    </wsdl:port>
+    <wsdl:port name="WebService1Soap12" binding="tns:WebService1Soap12">
+      <soap12:address location="http://aggcontacto.somee.com/WebService1.asmx" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

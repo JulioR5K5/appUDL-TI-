@@ -1,0 +1,129 @@
+:root{
+  --udl-azul: #0b2a5b;
+  --udl-rojo: #c8102e;
+}
+
+
+/* =====================================================
+   NAV KERONE SYSTEMS
+   Firma: Nav_keroneSystems
+   Sección: NAV SUPERIOR
+===================================================== */
+
+/* Nav principal */
+#Nav_keroneSystems {
+     background-color: var(--udl-rojo);
+}
+
+/* Wrapper del nav
+   Aumentamos altura para que el logo de 60px respire */
+.ks-nav-wrapper {
+    height: 60px;
+    line-height: 60px;
+    position: relative;
+}
+
+/* Hamburguesa SIEMPRE visible */
+.ks-nav-trigger {
+    margin-left: 10px;
+    display: block !important;
+    height: 60px;
+    line-height: 60px;
+}
+
+/* =====================================================
+   LOGO CENTRAL (60px LEGIBLE)
+===================================================== */
+
+/* Logo centrado horizontalmente
+   SIN centrar vertical absoluto */
+.ks-nav-logo {
+    left: 50%;
+    transform: translateX(-50%);
+    position: absolute;
+}
+
+/* Imagen del logo */
+.ks-nav-logo img {
+    height: 70px;        /* EXACTO como pediste */
+    width: auto;
+    vertical-align: middle;
+}
+
+
+
+/* =====================================================
+   SIDENAV KERONE SYSTEMS
+===================================================== */
+
+.ks-sidenav {
+    background-color: #fff;
+}
+
+
+
+/* =====================================================
+   SIDENAV — USUARIO
+===================================================== */
+/* =====================================================
+   SIDENAV — USUARIO
+   Firma: Nav_keroneSystems
+===================================================== */
+
+/* Contenedor general del usuario */
+.ks-user-view {
+    position: relative;
+    padding: 16px;
+    text-align: center;
+}
+
+/* Fondo negro superior */
+.ks-user-bg {
+    background-color: var(--udl-azul);
+    height: 120px;
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+}
+
+/* Imagen del usuario (avatar)
+   Ajustada para imágenes grandes (500x500) */
+#ks-user-image {
+    width: 70px;
+    height: 70px;
+    border-radius: 50%;
+    object-fit: cover;          /* recorte correcto */
+    object-position: center;    /* centra el rostro */
+    position: relative;
+    margin-top: 25px;
+    border: 3px solid #fff;     /* contraste con fondo negro */
+    background-color: #fff;     /* evita transparencias raras */
+}
+
+/* Nombre del usuario
+   Ya está sobre fondo BLANCO */
+.ks-user-name {
+    margin-top: 12px;
+    color: #000;                /* 🔑 CAMBIO CLAVE */
+    font-weight: 600;
+    display: block;
+}
+
+/* Correo del usuario */
+.ks-user-email {
+    color: #e0e0e0;                /* gris legible */
+    font-size: 0.9rem;
+    display: block;
+}
+
+
+
+
+/* =====================================================
+   SIDENAV — LINKS
+===================================================== */
+
+.ks-sidenav-link {
+    font-weight: 500;
+}

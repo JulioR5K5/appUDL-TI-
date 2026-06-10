@@ -1,0 +1,263 @@
+:root{
+  --udl-azul:#0b2a5b;
+  --udl-rojo:#c8102e;
+  --udl-verde:#039b31; 
+}
+
+#searchEquipos:focus{
+    border-bottom: 1px solid var(--udl-azul) !important;
+    box-shadow: 0 1px 0 0 var(--udl-azul) !important;
+}
+
+.input-field input[type=text]:focus + label{
+    color: var(--udl-azul) !important;
+}
+
+.input-field .prefix.active{
+    color: var(--udl-azul) !important;
+}
+
+/* ================================
+   GRID EQUIPOS
+   ================================ */
+.ks-equipos-container{
+  margin-top:30px;
+}
+
+.ks-equipo-item{
+  text-align:center;
+  margin-bottom:30px;
+}
+
+.ks-icono-wrapper{
+  position:relative;
+  display:inline-block;
+  cursor:pointer;
+  transition:transform .2s ease;
+}
+
+.ks-icono-wrapper:hover{
+  transform:scale(1.05);
+}
+
+.ks-icono-equipo{
+  font-size:70px;
+  color:var(--udl-verde);
+}
+
+.ks-equipo-label{
+  margin-top:6px;
+  font-weight:600;
+  font-size:.9rem;
+}
+
+/* ================================
+   RESPONSIVE
+   ================================ */
+@media(max-width:600px){
+  .ks-icono-equipo{
+    font-size:55px;
+  }
+}
+
+/* ================================
+   MODAL QR (AJUSTADO EXACTO A IMAGEN)
+   ================================ */
+#modalQR{
+  width:400px !important;
+  max-width:90% !important;
+  border-radius:20px !important;
+  overflow:hidden !important;
+  margin:0 auto !important;
+}
+
+#modalQR .modal-content{
+  padding:30px 20px 20px 20px !important;
+  text-align:center !important;
+}
+
+/* CUADRO CENTRADO */
+#qr-canvas-k2{
+  width:220px !important;
+  height:220px !important;
+  margin:0 auto 20px auto !important;
+  border-radius:12px !important;
+  background:#e0e0e0 !important;
+  display:block !important;
+}
+
+/* TEXTO */
+#etqEquipoQRPrestamo{
+  margin:6px 0 0 0;
+  font-weight:bold;
+  font-size:14px;
+}
+
+/* ROW */
+#modalQR .row{
+  width:100% !important;
+  max-width:260px !important;
+  margin:0 auto !important;
+  display:flex !important;
+  align-items:center !important;
+}
+
+#modalQR .row .col{
+  float:none !important;
+  min-height:0 !important;
+}
+
+#modalQR .row .col.s8,
+#modalQR .row .col.s4{
+  padding:0 !important;
+}
+
+#modalQR .row .col.s8{
+  width:70% !important;
+  flex:0 0 70% !important;
+}
+
+#modalQR .row .col.s4{
+  width:30% !important;
+  flex:0 0 30% !important;
+  display:flex !important;
+  justify-content:flex-end !important;
+  align-items:center !important;
+}
+
+/* INPUT */
+#modalQR .input-field{
+  margin:0 !important;
+  width:100% !important;
+}
+
+#modalQR .input-field input{
+  margin:0 !important;
+}
+
+/* BOTÓN */
+#qr-btn-prestamo{
+  background-color: var(--udl-azul) !important;
+  border-radius:50% !important;
+  width:48px !important;
+  height:48px !important;
+  padding:0 !important;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+}
+
+#qr-btn-prestamo i{
+  line-height:1;
+  font-size:20px !important;
+}
+
+.ks-modal-qr{
+  width:90%;
+  max-width:420px;
+  border-radius:16px;
+}
+
+/* ===================== MODAL PRÉSTAMO ===================== */
+
+#modalPrestamo{
+    overflow: visible !important;
+    border-radius: 22px !important;
+    min-height: 85vh !important;
+    max-height: 86vh !important;
+}
+
+#modalPrestamo.modal-fixed-footer .modal-content{
+    height:auto !important;
+    max-height:none !important;
+    overflow:hidden !important;
+}
+
+#modalPrestamo .ks-modal-header{
+    border-radius:22px 22px 0 0;
+    padding:16px 0;
+}
+
+#modalPrestamo .ks-modal-title{
+    font-weight:600;
+    margin:0;
+}
+
+#modalPrestamo .modal-content{
+    padding:32px 20px 16px 20px;
+    text-align:center;
+}
+
+#modalPrestamo .ks-prestamo-wrapper{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    gap:20px;
+}
+
+#modalPrestamo #imagenAlumno{
+    width:clamp(140px,38vw,200px);
+    height:clamp(140px,38vw,200px);
+    border-radius:50%;
+    object-fit:cover;
+    display:block;
+    margin:0 auto;
+    border:5px solid orange;
+}
+
+#modalPrestamo .ks-info-wrapper p{
+    margin:6px 0;
+    font-size:14px;
+}
+
+#modalPrestamo .modal-footer{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    padding:20px 0 0 0 !important;
+    margin:0 !important;
+    overflow: visible !important;
+}
+
+#RegistrarActividad{
+    border-radius:999px;
+    width:52px;
+    height:52px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+#modalPrestamo .modal-close{
+    border-radius:999px;
+    width:52px;
+    height:52px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+#modalPrestamo,
+#modalPrestamo *{
+    overflow:hidden !important;
+}
+
+#modalPrestamo .modal-footer{
+    overflow:visible !important;
+}
+
+@media (min-width:768px){
+    #modalPrestamo{
+        max-width:600px;
+    }
+
+    #modalPrestamo .ks-prestamo-wrapper{
+        flex-direction:row;
+        justify-content:center;
+        text-align:left;
+    }
+
+    #modalPrestamo .ks-info-wrapper{
+        min-width:240px;
+    }
+}

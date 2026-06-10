@@ -1,0 +1,10 @@
+C:\Users\Students\Documents\Visual Studio 2010\Projects\AppUDL2\AppUDL2\bin\AppUDL2.dll
+C:\Users\Students\Documents\Visual Studio 2010\Projects\AppUDL2\AppUDL2\bin\AppUDL2.pdb
+C:\Users\Students\Documents\Visual Studio 2010\Projects\AppUDL2\AppUDL2\obj\Debug\AppUDL2.dll
+C:\Users\Students\Documents\Visual Studio 2010\Projects\AppUDL2\AppUDL2\obj\Debug\AppUDL2.pdb
+C:\Users\Students\Documents\Visual Studio 2010\Projects\AppUDL2\AppUDL2\obj\Debug\AppUDL2.csprojResolveAssemblyReference.cache
+C:\Users\usuario\Desktop\JulioWorks-20260118T203005Z-1-001\JulioWorks\AppUDL2\AppUDL2\AppUDL2\obj\Debug\AppUDL2.csprojResolveAssemblyReference.cache
+C:\Users\usuario\Desktop\JulioWorks-20260118T203005Z-1-001\JulioWorks\AppUDL2\AppUDL2\AppUDL2\obj\Debug\AppUDL2.dll
+C:\Users\usuario\Desktop\JulioWorks-20260118T203005Z-1-001\JulioWorks\AppUDL2\AppUDL2\AppUDL2\bin\AppUDL2.dll
+C:\Users\usuario\Desktop\JulioWorks-20260118T203005Z-1-001\JulioWorks\AppUDL2\AppUDL2\AppUDL2\bin\AppUDL2.pdb
+C:\Users\usuario\Desktop\JulioWorks-20260118T203005Z-1-001\JulioWorks\AppUDL2\AppUDL2\AppUDL2\obj\Debug\AppUDL2.pdb

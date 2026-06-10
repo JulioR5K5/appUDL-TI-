@@ -1,0 +1,320 @@
+:root{
+  --udl-azul:#0b2a5b;
+  --udl-rojo:#c8102e;
+}
+
+/* ================================
+   ELIMINAR EQUIPO – KERONE SYSTEMS
+   ================================ */
+
+
+   /* ================================
+   ELIMINAR EQUIPO – Search
+   ================================ */
+
+#ks-search-eliminar-eq:focus{
+    border-bottom: 1px solid var(--udl-azul) !important;
+    box-shadow: 0 1px 0 0 var(--udl-azul) !important;
+}
+
+.input-field input[type=text]:focus + label{
+    color: var(--udl-azul) !important;
+}
+
+.input-field .prefix.active{
+    color: var(--udl-azul) !important;
+}
+
+
+
+
+.ks-eliminar-container {
+    margin-top: 32px;
+}
+
+/* BUSCADOR */
+.ks-eliminar-buscador {
+    margin-bottom: 24px;
+}
+
+/* CONTENEDOR TARJETAS */
+.ks-eliminar-lista {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+/* CARD EQUIPO (MISMA LÓGICA QUE AJUSTES) */
+.ks-eliminar-card {
+    background: #ffffff;
+    border-radius: 14px;
+    padding: 18px 16px;
+    margin: 10px;
+    width: 260px;
+    color: #000000;
+    cursor: pointer;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ks-eliminar-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.35);
+}
+
+/* ICONO */
+.ks-eliminar-icon {
+    font-size: 64px;
+    margin-bottom: 10px;
+}
+
+/* TEXTO */
+.ks-eliminar-no-equipo {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.ks-eliminar-etq {
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .ks-eliminar-card {
+        width: 90%;
+    }
+}
+
+
+/* BOTÓN ELIMINADOS */
+.ks-btn-eliminados {
+    background-color: var(--udl-azul);
+    border-radius: 999px;
+    padding: 0 28px;
+    height: 44px;
+    line-height: 44px;
+    font-weight: 600;
+    text-transform: none;
+}
+
+.ks-btn-eliminados i {
+    margin-right: 6px;
+}
+
+.ks-btn-eliminados.waves-effect .waves-ripple {
+    background-color: var(--udl-rojo);
+}
+
+
+/* AJUSTE RESPONSIVE */
+.ks-eliminar-btn-wrap {
+    margin-top: 16px;
+}
+
+@media (max-width: 600px) {
+    .ks-eliminar-btn-wrap {
+        text-align: center;
+    }
+}
+
+@media (max-width: 600px) {
+  .ks-btn-eliminados {
+    font-size: 10px;
+  }
+}
+/* ================================
+   OVERRIDE MATERIALIZE – BOTÓN
+   ================================ */
+
+.ks-btn-eliminados:hover,
+.ks-btn-eliminados:focus,
+.ks-btn-eliminados:active {
+    background-color: var(--udl-rojo) !important;
+}
+
+
+/* ================================
+   EQUIPO ITEM (MISMO QUE AJUSTES)
+   ================================ */
+.equipo-item{
+  text-align:center;
+  margin-bottom:30px;
+}
+.icono-wrapper{
+  position:relative;
+  display:inline-block;
+}
+.medallita-equipo{
+  position:absolute;
+  top:-6px;
+  right:-6px;
+  width:30px;
+  height:30px;
+  background:#000;
+  color:#fff;
+  font-size:.85rem;
+  font-weight:800;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  pointer-events:none;
+}
+@media (max-width:600px){
+  .medallita-equipo{
+    width:30px;
+    height:30px;
+    top:-4px;
+    right:-4px;
+  }
+}
+
+
+/* ================================
+   MODAL ELIMINAR EQUIPO – K2
+   ================================ */
+
+.ks-modal-eliminar{
+    border-radius:16px;
+    overflow:hidden;
+    max-width:520px;
+}
+
+/* HEADER */
+.ks-modal-eliminar-header{
+    background:var(--udl-rojo);
+    color:#fff;
+    padding:14px 18px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+}
+
+.ks-modal-logo{
+    height:36px;
+}
+
+.ks-modal-title{
+    font-size:1.2rem;
+    font-weight:700;
+    text-align:center;
+    flex-grow:1;
+}
+
+/* BODY */
+.ks-modal-eliminar-body{
+    padding:24px 20px;
+    text-align:center;
+}
+
+.ks-modal-eliminar-icon{
+    font-size:72px;
+    margin-bottom:12px;
+}
+
+.ks-modal-eliminar-text{
+    font-size:1.05rem;
+    font-weight:600;
+    margin-bottom:12px;
+}
+
+.ks-modal-eliminar-hidden{
+    display:none;
+}
+
+.ks-modal-eliminar-etq{
+    font-size:1.1rem;
+    margin-top:6px;
+}
+
+/* BOTONES */
+.ks-modal-eliminar-actions{
+    margin-top:24px;
+    display:flex;
+    justify-content:center;
+    gap:18px;
+}
+
+.ks-btn-cancelar,
+.ks-btn-confirmar{
+    border-radius:999px;
+    width:48px;
+    height:48px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:0;
+}
+
+.ks-btn-cancelar{
+    background:var(--udl-azul);
+}
+
+.ks-btn-confirmar{
+    background:var(--udl-rojo);
+}
+
+.ks-btn-cancelar i,
+.ks-btn-confirmar i{
+    margin:0;
+}
+
+/* ================================
+   OVERRIDE MODAL MATERIALIZE
+   ================================ */
+
+#modalEliminarEquipo.modal {
+    max-height: none !important;
+    height: auto !important;
+    overflow: hidden !important;
+    border-radius: 16px !important;
+}
+
+
+
+.ks-eliminar-lista{
+  display:grid !important;
+
+  /* 🔥 CENTRADO ABSOLUTO HORIZONTAL */
+  width:100% !important;
+  margin:0 auto !important;
+  justify-content:center !important;
+
+  /* 🔥 CENTRADO CONTENIDO INTERNO */
+  justify-items:center !important;
+  align-items:start !important;
+  align-content:start !important;
+
+  gap:26px !important;
+}
+
+/* 🔥 NEUTRALIZA FLEX / COL / MÁRGENES */
+.ks-eliminar-lista .equipo-item{
+  flex:none !important;
+  width:auto !important;
+  max-width:none !important;
+  margin:0 !important;
+  padding:0 !important;
+}
+
+/* ================= PC ================= */
+@media (min-width:993px){
+  .ks-eliminar-lista{
+    grid-template-columns:repeat(6, 120px) !important;
+  }
+}
+
+/* ================= TABLET ================= */
+@media (max-width:992px){
+  .ks-eliminar-lista{
+    grid-template-columns:repeat(4, 120px) !important;
+  }
+}
+
+/* ================= CELULAR ================= */
+@media (max-width:600px){
+  .ks-eliminar-lista{
+    grid-template-columns:repeat(3, 100px) !important;
+    gap:18px !important;
+  }
+}

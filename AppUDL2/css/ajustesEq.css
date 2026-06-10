@@ -1,0 +1,344 @@
+:root{
+  --udl-azul:#0b2a5b;
+  --udl-rojo:#c8102e;
+}
+
+/* ================================
+   EQUIPO ITEM
+   ================================ */
+.equipo-item{
+  text-align:center;
+  margin-bottom:30px;
+}
+.icono-wrapper{
+  position:relative;
+  display:inline-block;
+}
+.medallita-equipo{
+  position:absolute;
+  top:-6px;
+  right:-6px;
+  width:26px;
+  height:26px;
+  background:#000;
+  color:#fff;
+  font-size:.85rem;
+  font-weight:800;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  pointer-events:none;
+}
+@media (max-width:600px){
+  .medallita-equipo{
+    width:24px;
+    height:24px;
+    top:-4px;
+    right:-4px;
+  }
+}
+
+#filtroEquipos:focus{
+    border-bottom: 1px solid var(--udl-azul) !important;
+    box-shadow: 0 1px 0 0 var(--udl-azul) !important;
+}
+
+.input-field input[type=text]:focus + label{
+    color: var(--udl-azul) !important;
+}
+
+.input-field .prefix.active{
+    color: var(--udl-azul) !important;
+}
+
+/* ================================
+   MODAL AJUSTES EQUIPO
+   ================================ */
+#kerone-modalAjustes{
+  width:88%;
+  max-width:720px;
+  border-radius:16px;
+  overflow:hidden;
+  height:auto !important;
+}
+#kerone-modalAjustes .modal-header{
+  background:var(--udl-azul);
+  color:#fff;
+  padding:16px 20px;
+  margin:0;
+}
+#kerone-modalAjustes .modal-content{
+  padding:16px 20px;
+  margin:0;
+  height:auto !important;
+  min-height:unset !important;
+  max-height:unset !important;
+  overflow:hidden !important;
+}
+#kerone-modalAjustes .modal-footer{
+  display:none !important;
+  height:0 !important;
+  padding:0 !important;
+  margin:0 !important;
+}
+#kerone-modalAjustes .row{
+  margin-bottom:0 !important;
+}
+#iconoModalEquipo{
+  font-size:80px;
+  margin:0;
+}
+.ks-field{
+  margin-bottom:10px;
+}
+.ks-botones{
+  margin-top:6px;
+  display:flex;
+  gap:8px;
+}
+.modal{
+  max-height:none !important;
+  height:auto !important;
+}
+
+/* ================================
+   DESKTOP
+   ================================ */
+@media (min-width:601px){
+  #kerone-modalAjustes{
+    width:70%;
+    max-width:680px;
+  }
+}
+
+/* ================================
+   HISTORIAL HEADER (BASE)
+   ================================ */
+.ks-historial-header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:8px;
+  margin-bottom:12px;
+}
+.ks-historial-header > .col{
+  display:flex;
+  align-items:center;
+  justify-content:stretch;
+  padding-left:0 !important;
+  padding-right:0 !important;
+  min-width:0;
+}
+
+/* ================================
+   BOTONES (CAPSULAS)
+   ================================ */
+.ks-btn-volver,
+.ks-btn-buscar{
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  border-radius:999px;
+  padding:6px 14px;
+  line-height:1;
+  min-height:36px;
+  position:relative;
+  overflow:hidden;
+  white-space:nowrap;
+}
+.ks-btn-volver{ background:var(--udl-rojo); }
+.ks-btn-buscar{ background:var(--udl-azul); }
+.ks-btn-volver i,
+.ks-btn-buscar i{
+  margin:0 !important;
+  line-height:1;
+}
+
+/* ================================
+   DATEPICKERS – BASE (NO CORTADOS)
+   ================================ */
+#vistaHistorialEquipo input[type="date"]{
+  display:block;
+  width:100%;
+  max-width:100%;
+  min-width:140px;              /* FUERZA ANCHO REAL */
+  height:36px;
+  box-sizing:border-box;
+  border-radius:12px;
+  padding:6px 2.6rem 6px 12px;  /* ESPACIO ICONO */
+  font-size:.9rem;
+  line-height:1;
+  text-align:center;
+  background:#fff;
+  appearance:none;
+  -webkit-appearance:none;
+  position:relative;
+}
+#vistaHistorialEquipo input[type="date"]::-webkit-datetime-edit{
+  padding:0;
+}
+#vistaHistorialEquipo input[type="date"]::-webkit-datetime-edit-fields-wrapper{
+  display:flex;
+  justify-content:center;
+}
+#vistaHistorialEquipo input[type="date"]::-webkit-calendar-picker-indicator{
+  position:absolute;
+  right:8px;
+  opacity:1;
+  cursor:pointer;
+  margin:0;
+  padding:0;
+}
+
+/* ================================
+   TABLA HISTORIAL
+   ================================ */
+.tabla-contenedor{
+  width:100%;
+  overflow-x:auto;
+}
+#vistaHistorialEquipo table,
+#vistaHistorialEquipo table.responsive-table{
+  width:100%;
+  border-collapse:collapse;
+  display:table !important;
+}
+#vistaHistorialEquipo thead{ display:table-header-group !important; }
+#vistaHistorialEquipo tbody{ display:table-row-group !important; }
+#vistaHistorialEquipo tr{ display:table-row !important; }
+#vistaHistorialEquipo th,
+#vistaHistorialEquipo td{
+  font-size:.9rem;
+  white-space:nowrap;
+  padding:6px 8px;
+  vertical-align:middle;
+}
+
+/* ================================
+   TABLET
+   ================================ */
+@media (max-width:992px){
+
+  /* 🔧 ANULA EL ANCHO DE MATERIALIZE EN ESTA VISTA */
+  .ks-historial-header > .col{
+    flex:unset !important;
+    width:auto !important;
+    max-width:none !important;
+  }
+
+  .ks-historial-header{
+    display:grid !important;
+    grid-template-columns:
+      44px                 /* volver */
+      minmax(200px,1fr)    /* fecha inicio */
+      minmax(200px,1fr)    /* fecha fin */
+      44px;                /* buscar */
+    gap:12px;
+    align-items:center;
+  }
+
+  /* ===== DATE PICKERS ===== */
+  #vistaHistorialEquipo input[type="date"]{
+    width:100%;
+    min-width:200px;          /* 🔥 ANCHO REAL */
+    height:44px;
+    font-size:.9rem;
+    padding:6px 2.4rem 6px 12px;
+    line-height:1.2;
+    white-space:nowrap;
+  }
+
+  /* ===== BOTONES ===== */
+  .ks-btn-volver,
+  .ks-btn-buscar{
+    width:44px !important;
+    height:44px !important;
+    min-width:44px !important;
+    max-width:44px !important;
+    padding:0 !important;
+    border-radius:50% !important;
+    aspect-ratio:1/1;
+
+    display:flex !important;
+    align-items:center !important;
+    justify-content:center !important;
+  }
+
+  .ks-btn-volver{
+    font-size:0 !important;
+  }
+
+  .ks-btn-volver i.left{
+    margin:0 !important;
+  }
+
+  .ks-btn-volver i,
+  .ks-btn-buscar i{
+    font-size:20px !important;
+    line-height:1 !important;
+  }
+
+  /* ===== TABLA ===== */
+  #vistaHistorialEquipo th,
+  #vistaHistorialEquipo td{
+    font-size:.78rem;
+    padding:5px 6px;
+  }
+}
+
+
+/* ================================
+   MÓVIL
+   ================================ */
+@media (max-width:600px){
+  #kerone-modalAjustes{ width:94%; }
+  #iconoModalEquipo{ font-size:70px; }
+
+  .ks-historial-header{
+    display:grid !important;
+    grid-template-columns:40px minmax(0,1fr) minmax(0,1fr) 40px; /* 🔧 NO INVADEN BOTONES */
+    gap:6px;
+    align-items:center;
+  }
+
+  .ks-btn-volver,
+  .ks-btn-buscar{
+    width:40px !important;
+    height:40px !important;      /* 🔧 CÍRCULO REAL */
+    min-height:40px !important;  /* 🔧 CÍRCULO REAL */
+    padding:0 !important;        /* 🔧 ICONO CENTRADO */
+    border-radius:50% !important;/* 🔧 REDONDEADO */
+  }
+
+  .ks-btn-volver{
+    font-size:0 !important;      /* 🔧 QUITA TEXTO EN MÓVIL */
+  }
+
+  .ks-btn-volver i.left{
+    margin:0 !important;         /* 🔧 CENTRADO */
+  }
+
+  .ks-btn-volver i,
+  .ks-btn-buscar i{
+    font-size:18px !important;   /* 🔧 ICONO LEGIBLE */
+    line-height:1 !important;
+  }
+
+  #vistaHistorialEquipo input[type="date"]{
+    height:40px;                 /* 🔧 MISMA ALTURA QUE BOTONES */
+    font-size:.78rem;            /* 🔧 MÁS COMPACTO PARA QUE QUEPA */
+    min-width:0;                 /* 🔧 RESPETA LA COLUMNA */
+    padding:6px 2.1rem 6px 8px;  /* 🔧 SIN EMPUJAR BOTONES */
+  }
+
+  #vistaHistorialEquipo table,
+  #vistaHistorialEquipo table.responsive-table{
+    min-width:520px;
+  }
+  #vistaHistorialEquipo th,
+  #vistaHistorialEquipo td{
+    font-size:.68rem;
+    padding:4px 6px;
+  }
+}

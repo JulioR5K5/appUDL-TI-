@@ -1,0 +1,1112 @@
+.login-container {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.login-box {
+    padding: 20px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    text-align: center;
+}
+.login-logo img {
+    width: 100%;
+    max-width: 500px;
+    max-height: 280px;
+    height: auto;
+    object-fit: contain;
+}
+
+
+
+.g_id_signin {
+    display: flex;
+    justify-content: center;
+    margin-top: 15px;
+}
+
+
+
+
+
+
+/* Ajustes para el modal */
+.modal.modal-fixed-footer {
+    max-height: 100vh;
+    height: 100vh;
+    width: 100vw;
+    margin: 0;
+    top: 0 !important;
+}
+
+
+
+.modal-content {
+    height: calc(100% - 56px); /* Resta el espacio del footer */
+    overflow: hidden;
+}
+
+
+
+
+#modalQRDevolucion {
+  max-width: 320px; /* 🔥 Reduce el tamaño máximo del modal */
+  width: 100%;
+  border-radius: 15px; /* 🔥 Redondear bordes */
+  overflow: hidden; /* 🔥 Elimina scroll */
+  margin: 0 auto; /* 🔥 Centrado */
+}
+
+#modalQRDevolucion .modal-content {
+  padding: 0 !important; /* 🔥 Quitar padding extra */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  overflow: hidden; /* 🔥 Evitar desbordamientos */
+}
+
+#qr-canvas-devolucion {
+  width: 100% !important;
+  height: auto !important;
+  max-width: 300px !important; /* 🔥 Ajusta el tamaño máximo del canvas */
+  aspect-ratio: 1 / 1;
+  object-fit: cover; /* 🔥 Rellenar el espacio del canvas */
+  border-radius: 10px; /* 🔥 Bordes redondeados */
+  display: block;
+}
+
+
+/* ============================ MODAL AGREGAR EQUIPO – RESPONSIVO COMPLETO ============================ */
+/* ============================ MODAL AGREGAR EQUIPO – RESPONSIVO COMPLETO ============================ */
+/* ============================ MODAL AGREGAR EQUIPO – RESPONSIVO COMPLETO ============================ */
+/* ============================ MODAL AGREGAR EQUIPO – RESPONSIVO COMPLETO ============================ */
+/* ============================ MODAL AGREGAR EQUIPO – RESPONSIVO COMPLETO ============================ */
+/* ============================ MODAL AGREGAR EQUIPO – RESPONSIVO COMPLETO ============================ */
+/* ============================ MODAL AGREGAR EQUIPO – RESPONSIVO COMPLETO ============================ */
+/* ============================ MODAL AGREGAR EQUIPO – RESPONSIVO COMPLETO ============================ */
+.modal-agregar-equipo {
+  width: 90%;
+  max-width: 600px;
+  border-radius: 20px;
+  padding: 0;
+  overflow: hidden !important;
+  height: auto;
+  max-height: 90vh;
+  margin: 5vh auto; /* separación arriba y abajo */
+}
+
+/* ============================ ENCABEZADO ============================ */
+.modal-header-agregar {
+  background-color: black;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  padding: 10px;
+}
+
+.logo-header {
+  height: 40px;
+  margin: 0 10px;
+  border-radius: 10px;
+}
+
+.titulo-modal {
+  color: white;
+  margin: 0;
+  flex-grow: 1;
+  text-align: center;
+  font-size: 1.8rem;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* ============================ CONTENIDO GENERAL ============================ */
+.modal-content-agregar {
+  padding: 20px;
+}
+
+.contenido-agregar {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 20px;
+}
+
+/* ============================ ICONO ============================ */
+.icono-equipo {
+  flex: 0 0 120px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-width: 110px;
+  padding-top: 10px;
+}
+
+/* ============================ FORMULARIO ============================ */
+.formulario-equipo {
+  flex: 1 1 320px;
+  margin-left: 0;
+}
+
+/* ============================ Alineación correcta del label "No de Equipo" ============================ */
+#no_equipo_label {
+  margin-top: 28px !important;
+}
+
+/* ============================ FOOTER ============================ */
+.modal-footer-agregar {
+  display: flex;
+  justify-content: center;
+  padding: 18px 15px 22px;
+}
+
+.boton-footer {
+  margin: 0 15px;
+}
+
+/* ============================================================ RESPONSIVO PARA TABLETS (600px – 992px) ============================================================ */
+@media (max-width: 992px) {
+  .modal-agregar-equipo {
+    width: 92%;
+    max-width: 520px;
+    max-height: 92vh;
+    margin: 4vh auto;
+  }
+
+  .contenido-agregar {
+    flex-direction: column;
+    align-items: center;
+    gap: 15px;
+  }
+
+  .icono-equipo {
+    padding-top: 0;
+  }
+
+  .formulario-equipo {
+    width: 100%;
+  }
+
+  #no_equipo_label {
+    margin-top: 22px !important;
+  }
+}
+
+/* ============================================================ MODAL 100% RESPONSIVO SIN SCROLL (≤ 600px) ============================================================ */
+@media (max-width: 600px) {
+  .modal-agregar-equipo {
+    width: 92% !important;
+    max-width: 380px !important;
+    max-height: 90vh !important;
+    margin: 4vh auto !important;
+    border-radius: 16px !important;
+    padding: 0 !important;
+    overflow: hidden !important;
+  }
+
+  .modal-content-agregar {
+    padding: 12px 14px !important;
+  }
+
+  .modal-header-agregar {
+    padding: 10px 10px !important;
+  }
+
+  .titulo-modal {
+    font-size: 1.25rem !important;
+    margin: 0 !important;
+  }
+
+  .logo-header {
+    width: 42px !important;
+    height: 42px !important;
+  }
+
+  .contenido-agregar {
+    flex-direction: column;
+    align-items: center;
+    gap: 6px !important;
+  }
+
+  .icono-equipo i {
+    font-size: 38px !important;
+    margin-bottom: 0 !important;
+  }
+
+  .formulario-equipo {
+    width: 100% !important;
+    margin-top: 2px !important;
+  }
+
+  .input-field {
+    margin-top: 10px !important;
+    margin-bottom: 6px !important;
+  }
+
+  input[type="text"] {
+    font-size: 15px !important;
+  }
+
+  label {
+    font-size: 13px !important;
+  }
+
+  #no_equipo_label {
+    font-size: 16px !important;
+    margin-top: 6px !important;
+  }
+
+  .row {
+    gap: 10px !important;
+  }
+
+  .modal-footer-agregar {
+    padding: 10px !important;
+    display: flex;
+    justify-content: center;
+    gap: 14px;
+  }
+
+  .boton-footer {
+    width: 40px !important;
+    height: 36px !important;
+    padding: 0 !important;
+  }
+
+  /* ============================ FIX: QUITAR LÍNEA DE ABAJO DEL -- Y ALINEAR ============================ */
+  .fila-doble-agregar {
+    display: flex !important;
+    align-items: center !important; /* Alinea guiones con el input */
+  }
+
+  .fila-doble-agregar .input-field:first-child #no_equipo_label {
+    margin-top: 0 !important;
+    border: none !important;
+    border-bottom: none !important;
+    box-shadow: none !important;
+    background: none !important;
+  }
+}
+
+/* ============================================================ EXTRA: ESCALADO PARA PANTALLAS MUY PEQUEÑAS (≤ 360px) ============================================================ */
+@media (max-width: 360px) {
+  .modal-agregar-equipo {
+    transform: scale(0.92);
+    transform-origin: top center;
+  }
+}
+
+/* ============================================================ RESPONSIVO EXTRAGRANDE (MONITORES) ============================================================ */
+@media (min-width: 1400px) {
+  .modal-agregar-equipo {
+    max-width: 650px;
+    margin: 6vh auto;
+  }
+
+  .icono-equipo {
+    padding-top: 25px;
+  }
+
+  #no_equipo_label {
+    margin-top: 30px !important;
+  }
+}
+
+
+
+/* ============================ MODAL AGREGAR EQUIPO – RESPONSIVO COMPLETO ============================ *//* ============================ MODAL AGREGAR EQUIPO – RESPONSIVO COMPLETO ============================ */
+/* ============================ MODAL AGREGAR EQUIPO – RESPONSIVO COMPLETO ============================ */
+/* ============================ MODAL AGREGAR EQUIPO – RESPONSIVO COMPLETO ============================ */
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#modalEliminarEquipo {
+    border-radius: 22px !important;
+    overflow: hidden;
+}
+
+#modalEliminarEquipo .modalEliminarEquipo-content {
+    border-radius: 22px !important;
+    padding: 0;
+    overflow: hidden;
+}
+
+#modalEliminarEquipo .modalEliminarEquipo-header {
+    background-color: #8B0000;
+    color: white;
+    text-align: center;
+    padding: 1rem;
+    border-top-left-radius: 22px;
+    border-top-right-radius: 22px;
+}
+
+#modalEliminarEquipo .modalEliminarEquipo-body {
+    padding: 2rem;
+    text-align: center;
+}
+
+#modalEliminarEquipo .modalEliminarEquipo-contenido {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    margin-bottom: 1rem;
+}
+
+#modalEliminarEquipo .modalEliminarEquipo-contenido i {
+    font-size: 3rem;
+}
+
+#modalEliminarEquipo .modalEliminarEquipo-botones {
+    margin-top: 2rem;
+}
+
+#modalEliminarEquipo .modalEliminarEquipo-botones .btn {
+    margin: 0 0.5rem;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+#modalConfiguracionEquipo {
+    border-radius: 22px !important;
+    overflow: hidden !important;
+    max-width: 60vw !important; /* Disminuye ancho en pantallas grandes */
+    max-height: 80vh !important;
+    width: auto !important;
+    padding: 0 !important;
+    background-color: white !important;
+}
+
+@media (max-width: 992px) { /* Pantallas medianas (tablets) */
+    #modalConfiguracionEquipo {
+        max-width: 85vw !important; /* Más ancho que en pantallas grandes */
+    }
+}
+
+@media (max-width: 600px) { /* Dispositivos móviles */
+    #modalConfiguracionEquipo {
+        max-width: 95vw !important;
+        max-height: 90vh !important;
+    }
+}
+
+#modalConfiguracionEquipo .modal-header {
+    background-color: black !important;
+    color: white !important;
+    text-align: center !important;
+    padding: 1rem !important;
+    border-top-left-radius: 22px !important;
+    border-top-right-radius: 22px !important;
+    width: 100% !important;
+    box-sizing: border-box !important;
+}
+
+#modalConfiguracionEquipo .modal-content {
+    padding: 1rem !important;
+    border-bottom-left-radius: 22px !important;
+    border-bottom-right-radius: 22px !important;
+    margin: 0 !important;
+}
+
+#modalConfiguracionEquipo .modal-body {
+    padding: 1rem !important;
+}
+
+#modalConfiguracionEquipo .row {
+    margin: 0 !important;
+}
+
+#modalConfiguracionEquipo .col {
+    padding: 0.5rem !important;
+}
+
+#modalConfiguracionEquipo .tabla-contenedor {
+    max-height: 270px; /* Ajusta altura según necesidad */
+    overflow-y: auto !important;
+}
+
+#modalConfiguracionEquipo table.striped {
+    width: 80%;
+    table-layout: fixed;
+}
+
+
+
+@media (max-width: 600px) {
+    #modalConfiguracionEquipo .modal-content {
+        padding: 0.5rem !important;
+    }
+
+    #modalConfiguracionEquipo table.striped {
+        font-size: 0.8rem !important;
+    }
+
+    #modalConfiguracionEquipo .modal-header h5 {
+        font-size: 1.2rem !important;
+    }
+
+    #modalConfiguracionEquipo .material-icons.large {
+        font-size: 3rem !important;
+    }
+}
+
+
+
+
+
+/* ========== CONTENEDOR PRINCIPAL DE TABS ========== */
+.tabs-distribuidos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  padding: 0;
+  margin: 0 auto 30px auto;
+  width: 100% !important;
+  max-width: none !important;
+  overflow: visible !important;
+  border-bottom: none !important;
+  gap: 6px;
+}
+
+/* ========== OCULTA LA LÍNEA ROJA DE MATERIALIZE (el tab activo) ========== */
+.tabs .indicator {
+  display: none !important;
+}
+
+/* ========== TAB INDIVIDUAL ========== */
+.tabs-distribuidos .tab {
+  text-align: center;
+  padding: 6px 0;
+  box-sizing: border-box;
+  white-space: normal;
+}
+
+/* ========== ESTILO INTERNO DE CADA TAB ========== */
+.tabs-distribuidos .tab a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  font-size: 11px;
+  color: black !important;
+  padding: 6px 4px;
+  line-height: 1.2;
+  min-height: 60px;
+  overflow: visible !important;
+  background-color: transparent;
+  border-radius: 6px;
+}
+
+/* ========== ÍCONOS ========== */
+.tabs-distribuidos .tab a i.material-icons {
+  font-size: 22px;
+  margin-bottom: 2px;
+  color: black !important;
+}
+
+/* ========== TEXTO ========== */
+.tabs-distribuidos .tab a span {
+  display: block;
+  white-space: normal;
+  line-height: 1.1;
+}
+
+/* ========== RESPONSIVE PARA DISPOSITIVOS PEQUEÑOS (NO TOCAR) ========== */
+@media screen and (max-width: 600px) {
+  .tabs-distribuidos .tab {
+    flex: 0 0 33.33%;
+  }
+
+  .tabs-distribuidos {
+    margin-bottom: 95px;
+    gap: 10px;
+  }
+
+  .tabs-distribuidos .tab a {
+    font-size: 10px;
+    min-height: 70px;
+  }
+}
+
+/* ========== SOLO EN PANTALLAS MEDIANAS Y GRANDES (¡LO QUE PEDISTE!) ========== */
+@media screen and (min-width: 601px) {
+  html, body {
+    height: 100% !important;
+   
+  }
+
+  .tabs-distribuidos {
+    display: flex !important;
+    flex-wrap: nowrap !important;             /* Todos en una fila */
+    justify-content: center !important;       /* Centrado horizontal */
+    align-items: center !important;           /* Centrado vertical */
+    gap: 60px !important;                     /* Espaciado entre íconos */
+    overflow: visible !important;             /* Nada se desborda */
+    padding: 0 !important;
+    margin: 0 auto 30px auto !important;
+  }
+
+  .tabs-distribuidos .tab {
+    flex: 0 0 auto !important;
+    max-width: none !important;
+  }
+}
+
+
+
+/* ========== QR Tabs ========== */
+#modalQRTab {
+  max-width: 320px;
+  width: 100%;
+  border-radius: 15px;
+  overflow: hidden;
+  margin: 0 auto;
+}
+
+#modalQRTab .modal-content {
+  padding: 0 !important;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+#qr-canvas-tab {
+  width: 100% !important;
+  height: auto !important;
+  max-width: 300px !important;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  border-radius: 10px;
+  display: block;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 🖥️ Contenedor principal de la laptop */
+.laptop-frame {
+  position: relative;
+  width: 100%;
+  max-width: unset;
+  margin: 0 auto;
+}
+
+/* 🖼️ Imagen de fondo de la laptop */
+.laptop-background {
+  width: 100%;
+  height: auto;
+  display: block;
+  position: relative;
+  z-index: 0;
+}
+
+/* 📺 Área blanca de la laptop donde se monta la carta */
+.pantalla-laptop {
+  position: absolute;
+  top: 8.5%;
+  left: 9.3%;
+  width: 81.3%;
+  height: 69.5%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* 💥 Contenedor de la carta */
+#cardsAlumnos > .card-alumno-template {
+  width: 100% !important;
+  height: 100% !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  position: relative;
+  z-index: 3;
+}
+
+/* ✅ Carta ajustada */
+#cardsAlumnos .card {
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 auto !important;
+  border-radius: 20px;
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 4;
+  float: none !important;
+}
+
+/* 🖼️ Imagen del alumno */
+.card .card-image {
+  position: relative;
+  width: 100%;
+  height: calc(100% - 44px); /* ⚠️ Aquí se elimina el espacio blanco */
+  overflow: hidden;
+  background: linear-gradient(135deg, #0078D7, #00BFFF);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.card .card-image img {
+  width: 50%;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  border-radius: 10px;
+}
+
+/* 🕒 Hora */
+.card .card-image #horaAlumno {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  font-size: 12px;
+  padding: 3px 7px;
+  border-radius: 8px;
+  z-index: 5;
+}
+
+/* ✅ Fecha */
+.card .card-image #fechaAlumno {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  font-size: 12px;
+  padding: 3px 7px;
+  border-radius: 8px;
+  z-index: 5;
+}
+
+/* 🔵 Número redondo */
+.card-title {
+  position: absolute;
+  bottom: -20px;
+  right: 10px;
+  z-index: 5;
+}
+
+.card-title a {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  text-align: center;
+  text-decoration: none;
+}
+
+/* 📋 Contenido de la carta */
+.card .card-content {
+  background-color: #000;
+  color: white;
+  border-radius: 0 0 20px 20px;
+  padding: 0; /* 👈 QUITAMOS el padding que generaba el espacio blanco */
+  text-align: center;
+  box-sizing: border-box;
+  margin: 0;
+  flex: 0 0 auto;
+}
+
+.card .card-content p {
+  font-size: 10px;
+  margin: 2px 0;
+  font-weight: bold;
+  line-height: 1.1;
+}
+
+/* Número del equipo */
+.card span#noEquipo {
+  font-size: 13px !important;
+  font-weight: bold;
+}
+
+/* 💻 Ajuste para pantallas grandes (≥1025px) */
+@media screen and (min-width: 1025px) {
+  
+  /* Área blanca de la laptop: se hace más corta y se baja un poco visualmente */
+  .pantalla-laptop {
+    height: 57%;             /* 🔽 Disminuye la altura del área blanca para que no ocupe tanto */
+    margin-top: 30px;      /* 🔽 Se empuja hacia abajo para que quede alineada dentro de la laptop */
+  }
+
+  /* La carta ocupa toda el área blanca disponible */
+  #cardsAlumnos .card {
+    height: 100% !important; /* ⬆️ Se asegura que no se desborde ni deje espacios vacíos */
+  }
+
+  /* Se ajusta el alto de la imagen superior de la carta */
+  .card .card-image {
+    height: calc(100% - 20px); /* 🔽 Le resta 20px al total para dejar espacio al contenido de texto */
+  }
+}
+
+
+
+
+/* 📱 Responsivo para pantallas medianas */
+@media screen and (max-width: 1024px) {
+  .pantalla-laptop {
+    top: 8%;
+    left: 7%;
+    width: 86%;
+    height: 65%; /* 🔽 Antes: 72% */
+  }
+
+  #cardsAlumnos .card {
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  .card .card-image img {
+    width: 60%;
+  }
+
+  .card .card-image {
+    height: calc(100% - 40px); /* Ajuste proporcional */
+  }
+}
+
+
+/* 🖥️ Responsivo para pantallas medianas */
+@media screen and (max-width: 1024px) {
+
+  .pantalla-laptop {
+    top: 6%;
+    left: 5.5%;
+    width: 89%;
+    height: 72%;
+  }
+
+  #cardsAlumnos .card {
+    width: 100% !important;
+    height: 100% !important;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .card .card-image {
+    height: calc(100% - 24px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .card .card-image img {
+    width: 65%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .card .card-title {
+    bottom: -14px !important;
+    right: 6px !important;
+  }
+
+  .card .card-title a {
+    width: 20px !important;
+    height: 20px !important;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .card span#noEquipo {
+    font-size: 14px !important;
+  }
+
+  .card .card-image #horaAlumno,
+  .card .card-image #fechaAlumno {
+    font-size: 12px;
+    padding: 1px 4px;
+  }
+
+  .card .card-content {
+    height: 24px;
+    padding: 0 5px;
+    margin-top: 0;
+    z-index: 5;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0 0 20px 20px;
+  }
+
+  .card .card-content p {
+    font-size: 6px;
+    font-weight: bold;
+    margin: 0;
+    line-height: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+
+  #matriculaAlumno,
+  #grupoAlumno {
+    display: none;
+  }
+
+}
+
+
+/* 📱 Responsivo para celulares */
+@media screen and (max-width: 480px) {
+  .pantalla-laptop {
+    top: 6%;
+    left: 5.5%;
+    width: 89%;
+    height: 72%;
+  }
+
+  #cardsAlumnos .card {
+    width: 100% !important;
+    height: 100% !important;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .card .card-image {
+    height: calc(100% - 24px); /* Deja espacio para la franja negra */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .card .card-image img {
+    width: 65%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  /* 🔽 Ajuste visual para que el número de equipo sea visible */
+  .card .card-title {
+    bottom: -14px !important; /* Más arriba que antes (-20px) */
+    right: 6px !important;
+  }
+
+  .card .card-title a {
+    width: 20px !important;       /* 🔽 Círculo más pequeño */
+    height: 20px !important;
+    font-size: 10px;   /* 🔼 Número más grande dentro del círculo */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .card span#noEquipo {
+    font-size: 14px !important;
+  }
+
+  /* 🕒 Fecha y hora más chicas */
+  .card .card-image #horaAlumno,
+  .card .card-image #fechaAlumno {
+    font-size: 12px;
+    padding: 1px 4px;
+  }
+
+  /* 🟥 Franja negra con nombre */
+  .card .card-content {
+    height: 24px;
+    padding: 0 5px;
+    margin-top: 0;
+    z-index: 5;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0 0 20px 20px;
+  }
+
+  .card .card-content p {
+    font-size: 6px;
+    font-weight: bold;
+    margin: 0;
+    line-height: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  #matriculaAlumno,
+  #grupoAlumno {
+    display: none;
+  }
+}
+
+
+
+
+
+/*MODAL EQUIPOS ELIMINADOS*/
+
+/* --- Ajuste general del modal --- */
+#modalEquipoEliminado .modal-content {
+  border-radius: 15px !important;
+  padding: 0 !important;
+  max-height: none !important; /* Quita el límite que causa scroll */
+}
+
+/* Quitamos scroll del modal */
+#modalEquipoEliminado {
+  max-height: none !important;
+  overflow: visible !important;
+}
+
+/* --- Contenido interno --- */
+.modalEquipoEliminado-body {
+  padding: 25px;
+  max-height: none !important;
+}
+
+/* Icono centrado */
+#modalEquipoEliminado_icono {
+  display: block;
+  margin: 15px auto;
+  font-size: 75px;
+}
+
+/* --- Fecha y Hora en la MISMA línea sin desbordar --- */
+.modalFechaHora {
+  display: flex;
+  flex-wrap: wrap; /* Permite que se acomode si es muy pequeño */
+  gap: 8px;
+  align-items: center;
+  font-size: 18px;
+}
+
+/* Línea separadora entre fecha y hora */
+.modalSeparador {
+  margin: 0 5px;
+}
+
+/* --- BOTÓN centrado --- */
+.modalEquipoEliminado-botones {
+  text-align: center;
+  margin-top: 18px;
+}
+
+.modalEquipoEliminado-botones button {
+  border-radius: 8px;
+}
+
+
+/* =============================
+   📱 RESPONSIVE SMALL DEVICES
+   ============================= */
+
+/* Celulares */
+@media (max-width: 480px) {
+
+  #modalEquipoEliminado_icono {
+    font-size: 55px;
+  }
+
+  .modalEquipoEliminado-body {
+    padding: 15px;
+  }
+
+  .modalEquipoEliminado-info p {
+    font-size: 15px;
+  }
+
+  .modalFechaHora {
+    font-size: 15px;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .modalSeparador {
+    display: none; /* Quita la barrita para que no se encimen */
+  }
+}
+
+/* Tablets */
+@media (max-width: 768px) {
+  #modalEquipoEliminado_icono {
+    font-size: 65px;
+  }
+
+  .modalEquipoEliminado-info p {
+    font-size: 16px;
+  }
+}
+
+

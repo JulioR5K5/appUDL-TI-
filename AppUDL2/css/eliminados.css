@@ -1,0 +1,368 @@
+:root{
+  --udl-azul:#0b2a5b;
+  --udl-rojo:#c8102e;
+}
+
+
+#ks-search-eliminados-eq:focus{
+    border-bottom: 1px solid var(--udl-azul) !important;
+    box-shadow: 0 1px 0 0 var(--udl-azul) !important;
+}
+
+.input-field input[type=text]:focus + label{
+    color: var(--udl-azul) !important;
+}
+
+.input-field .prefix.active{
+    color: var(--udl-azul) !important;
+}
+
+/* ================================
+   ELIMINADOS – KERONE SYSTEMS
+   ================================ */
+
+.ks-eliminados-container {
+    margin-top: 32px;
+}
+
+/* HEADER */
+.ks-eliminados-header {
+    margin-bottom: 24px;
+}
+
+
+/* CARD EQUIPO ELIMINADO */
+.ks-eliminados-card {
+    background: #0b2a5b;
+    border-radius: 14px;
+    padding: 18px 16px;
+    margin: 10px;
+    width: 260px;
+    color: #ffffff;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.ks-eliminados-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 18px rgba(0,0,0,0.35);
+}
+
+/* ICONO */
+.ks-eliminados-icon {
+    font-size: 64px;
+    margin-bottom: 10px;
+}
+
+/* TEXTO */
+.ks-eliminados-no-equipo {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.ks-eliminados-info {
+    font-size: 14px;
+    opacity: 0.85;
+}
+
+/* BOTÓN ELIMINAR (ROJO) */
+.ks-btn-eliminar {
+    background-color: var(--udl-rojo);
+    border-radius: 999px;
+    padding: 0 28px;
+    height: 44px;
+    line-height: 44px;
+    font-weight: 600;
+    text-transform: none;
+}
+
+.ks-btn-eliminar i {
+    margin-right: 6px;
+}
+
+.ks-btn-eliminar.waves-effect .waves-ripple {
+    background-color: var(--udl-azul);
+}
+
+/* RESPONSIVE */
+@media (max-width: 600px) {
+    .ks-eliminados-card {
+        width: 90%;
+    }
+
+    .ks-eliminados-btn-wrap {
+        text-align: center;
+        margin-top: 16px;
+    }
+}
+
+
+/* ================================
+   OVERRIDE MATERIALIZE – BOTÓN ROJO
+   ================================ */
+
+.ks-btn-eliminar:hover,
+.ks-btn-eliminar:focus,
+.ks-btn-eliminar:active {
+    background-color: var(--udl-azul) !important;
+}
+
+
+
+/* ================================
+   CONTENEDOR
+   ================================ */
+.ks-eliminados-container{
+  margin-top:32px;
+}
+
+/* HEADER (buscador + botón) */
+.ks-eliminados-header{
+  margin-bottom:24px;
+}
+
+/* ================================
+   BOTÓN ELIMINAR (ROJO)
+   ================================ */
+.ks-btn-eliminar{
+  background-color:var(--udl-rojo);
+  border-radius:999px;
+  padding:0 28px;
+  height:44px;
+  line-height:44px;
+  font-weight:600;
+  text-transform:none;
+}
+.ks-btn-eliminar i{ margin-right:6px; }
+.ks-btn-eliminar.waves-effect .waves-ripple{
+  background-color:var(--udl-azul);
+}
+.ks-btn-eliminar:hover,
+.ks-btn-eliminar:focus,
+.ks-btn-eliminar:active{
+  background-color:var(--udl-azul) !important;
+}
+
+/* RESPONSIVE botón */
+.ks-eliminados-btn-wrap{ margin-top:16px; }
+@media (max-width:600px){
+  .ks-eliminados-btn-wrap{ text-align:center; }
+}
+
+@media (max-width: 600px) {
+  .ks-btn-eliminar {
+    font-size: 12px;
+  }
+}
+
+/* ================================
+   LISTA ORDENADA (FIJA, CON HUECOS)
+   ================================ */
+.ks-eliminados-lista{
+  display:grid;
+
+  /* ORIGINAL */
+  grid-template-columns: repeat(5, 120px);
+
+  gap:26px;
+
+  justify-content:start;
+
+  width: fit-content;
+  margin: 0 auto;
+
+  justify-items:center;
+  align-items:start;
+}
+
+/* Cada item ocupa una celda fija */
+.ks-eliminado-item{
+  width:120px;
+  text-align:center;
+}
+
+@media (max-width:992px){
+  .ks-eliminados-lista{
+    grid-template-columns: repeat(4, 120px);
+  }
+}
+
+@media (max-width:600px){
+  .ks-eliminados-lista{
+    grid-template-columns: repeat(3, 100px);
+    gap:18px;
+  }
+
+  .ks-eliminado-item{
+    width:100px;
+  }
+}
+
+
+
+/* ================================
+   ICONO + MEDALLITA (MISMO LENGUAJE)
+   ================================ */
+.icono-wrapper{
+  position:relative;
+  display:inline-block;
+}
+
+.medallita-equipo{
+  position:absolute;
+  top:-6px;
+  right:-6px;
+  width:40px;
+  height:40px;
+  background:#c8102e;
+  color:#fff;
+  font-size:.55rem;
+  font-weight:800;
+  border-radius:50%;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+  pointer-events:none;
+}
+
+@media (max-width:600px){
+  .ks-eliminado-item{ width:110px; }
+  .medallita-equipo{
+    width:40px;
+    height:40px;
+    top:-4px;
+    right:-4px;
+  }
+}
+
+/* texto visible (no_serie) */
+.ks-eliminado-serie{
+  margin-top:6px;
+  font-weight:700;
+  font-size:.9rem;
+  word-break:break-word;
+}
+
+/* ================================
+   MODAL EQUIPO ELIMINADO
+   ================================ */
+
+/* override materialize */
+#modalEquipoEliminado.modal{
+  max-height:none !important;
+  height:auto !important;
+  overflow:hidden !important;
+  border-radius:16px !important;
+}
+
+/* contenedor modal */
+.ks-modal-equipo-eliminado{
+  overflow:hidden;
+  max-width:620px;
+  border-radius:16px;
+}
+
+/* header */
+.ks-modal-eliminados-header{
+  background:var(--udl-azul);
+  color:#fff;
+  padding:14px 18px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+.ks-modal-logo{ height:44px; }
+.ks-modal-title{
+  font-size:1.2rem;
+  font-weight:800;
+  text-align:center;
+  flex-grow:1;
+}
+
+/* body */
+.ks-modal-eliminados-body{
+  padding:22px 20px;
+  overflow:hidden !important;
+}
+
+.ks-modal-eliminados-icon-wrap{
+  text-align:center;
+  margin-bottom:10px;
+}
+
+.ks-modal-eliminados-icon{
+  font-size:75px;
+}
+
+/* info */
+.ks-modal-eliminados-info p{
+  font-size:18px;
+  margin:6px 0;
+}
+.ks-modal-hidden{ display:none; }
+
+.ks-modal-fecha-hora{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  align-items:center;
+  font-size:18px;
+  margin-top:10px;
+}
+.ks-modal-separador{ margin:0 5px; }
+
+/* botón cerrar */
+.ks-modal-eliminados-actions{
+  text-align:center;
+  margin-top:18px;
+}
+.ks-btn-cerrar{
+  background:var(--udl-rojo);
+  border-radius:999px;
+  width:48px;
+  height:48px;
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  padding:0 !important;
+}
+.ks-btn-cerrar i{ margin:0 !important; }
+
+/* responsive modal */
+@media (max-width:480px){
+  .ks-modal-logo{ height:36px; }
+  .ks-modal-eliminados-icon{ font-size:55px; }
+  .ks-modal-eliminados-info p{ font-size:15px; }
+  .ks-modal-fecha-hora{
+    font-size:15px;
+    justify-content:center;
+    text-align:center;
+  }
+  .ks-modal-separador{ display:none; }
+}
+
+@media (max-width:768px){
+  .ks-modal-eliminados-icon{ font-size:65px; }
+  .ks-modal-eliminados-info p{ font-size:16px; }
+}
+
+
+/* =========================================================
+   🔥 FORZADO FINAL — 6 DESKTOP / 4 TABLET / 3 CELULAR
+   (NO SE ELIMINA NADA, SOLO OVERRIDE FINAL)
+   ========================================================= */
+
+.ks-eliminados-lista{
+  grid-template-columns: repeat(6, 120px) !important;
+}
+
+@media (max-width:992px){
+  .ks-eliminados-lista{
+    grid-template-columns: repeat(4, 120px) !important;
+  }
+}
+
+@media (max-width:600px){
+  .ks-eliminados-lista{
+    grid-template-columns: repeat(3, 100px) !important;
+  }
+}

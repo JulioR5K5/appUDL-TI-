@@ -1,0 +1,653 @@
+:root{
+  --udl-azul:#0b2a5b;
+  --udl-rojo:#c8102e;
+}
+
+.modal.modal-fixed-footer .modal-content {
+    height: auto !important;
+    overflow: hidden !important;
+}
+
+
+/* ===================== QR DEVOLUCIÓN ===================== */
+
+#modalQRDevolucion{
+  max-width:calc(100vw - 4cm);
+  width:auto;
+  border-radius:15px;
+  overflow:hidden;
+  margin:0 auto;
+}
+
+#modalQRDevolucion .modal-content{
+  padding:10px !important;
+  box-sizing:border-box;
+  text-align:center;
+}
+
+/* CANVAS */
+#qr-canvas-devolucion{
+  width:100% !important;
+  height:auto !important;
+  max-width:280px !important;
+  aspect-ratio:1/1;
+  object-fit:cover;
+  border-radius:10px;
+  display:block;
+  margin:0 auto;
+}
+
+/* TEXTO DE ETIQUETA (si existe) */
+#etqEquipoQR{
+  margin:6px 0 0 0;
+  font-weight:bold;
+  font-size:14px;
+}
+
+/* ROW INPUT + BOTÓN */
+#modalQRDevolucion .row{
+  width:100% !important;
+  max-width:260px !important;
+  margin:10px auto 0 auto !important;
+  display:flex !important;
+  flex-wrap:nowrap !important;
+  align-items:center !important;
+}
+
+#modalQRDevolucion .row .col{
+  float:none !important;
+  min-height:0 !important;
+}
+
+#modalQRDevolucion .row .col.s8,
+#modalQRDevolucion .row .col.s4{
+  padding:0 !important;
+}
+
+#modalQRDevolucion .row .col.s8{
+  width:66.666% !important;
+  flex:0 0 66.666% !important;
+}
+
+#modalQRDevolucion .row .col.s4{
+  width:33.333% !important;
+  flex:0 0 33.333% !important;
+  display:flex !important;
+  justify-content:flex-end !important;
+  align-items:center !important;
+}
+
+/* INPUT */
+#modalQRDevolucion .input-field{
+  margin:0 !important;
+  width:100% !important;
+}
+
+#modalQRDevolucion .input-field input{
+  margin:0 !important;
+}
+
+/* BOTÓN */
+
+#searchAlumnos:focus{
+    border-bottom: 1px solid var(--udl-azul) !important;
+    box-shadow: 0 1px 0 0 var(--udl-azul) !important;
+}
+
+.input-field input[type=text]:focus + label{
+    color: var(--udl-azul) !important;
+}
+
+.input-field .prefix.active{
+    color: var(--udl-azul) !important;
+}
+
+#qr-btn-devolucion{
+
+  background-color: var(--udl-azul) !important;
+  border-radius:50% !important;
+  width:42px;
+  height:42px;
+  padding:0 !important;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+}
+
+#btnQRTab{
+
+  background-color: var(--udl-azul) !important;
+  border-radius:50% !important;
+  width:42px;
+  height:42px;
+  padding:0 !important;
+  display:flex;
+  align-items:center;
+  justify-content:center;
+
+}
+
+#qr-btn-devolucion i{
+  line-height:1;
+}
+
+
+/* ===================== QR TAB ===================== */
+#modalQRTab{
+  max-width:calc(100vw - 4cm);
+  width:auto;
+  border-radius:15px;
+  overflow:hidden;
+  margin:0 auto;
+}
+#modalQRTab .modal-content{
+  padding:10px !important;
+  box-sizing:border-box;
+}
+#qr-canvas-tab{
+  width:100% !important;
+  height:auto !important;
+  max-width:280px !important;
+  aspect-ratio:1/1;
+  object-fit:cover;
+  border-radius:10px;
+  display:block;
+  margin:0 auto;
+}
+#modalQRTab .row{
+  width:100% !important;
+  max-width:260px !important;
+  margin:10px auto 0 auto !important;
+  display:flex !important;
+  flex-wrap:nowrap !important;
+  align-items:center !important;
+}
+#modalQRTab .row .col{float:none !important;min-height:0 !important;}
+#modalQRTab .row .col.s8,#modalQRTab .row .col.s4{padding:0 !important;}
+#modalQRTab .row .col.s8{width:66.666% !important;flex:0 0 66.666% !important;}
+#modalQRTab .row .col.s4{width:33.333% !important;flex:0 0 33.333% !important;display:flex !important;justify-content:flex-end !important;align-items:center !important;}
+#modalQRTab .input-field{margin:0 !important;width:100% !important;}
+#modalQRTab .input-field input{margin:0 !important;}
+#qr-btn-tab{
+  background-color:var(--udl-azul) !important;
+  border-radius:50% !important;
+  width:42px;height:42px;
+  padding:0 !important;
+  display:flex;align-items:center;justify-content:center;
+}
+#qr-btn-tab i{line-height:1;}
+
+/* ===================== MODAL DEVOLUCIÓN ===================== */
+#modalDevolucion {
+    overflow: visible !important;
+    border-radius: 22px !important;
+    min-height: 85vh !important;
+    max-height: 86vh !important;
+}
+
+
+.modal{overflow:hidden !important;}
+@media (min-width:768px){#modalDevolucion{max-width:600px;}}
+#modalDevolucion .navbar{border-radius:22px 22px 0 0;padding:16px 0;}
+#modalDevolucion .navbar h4{margin:0;text-align:center;font-weight:600;}
+#imagenAlumnoDevolucion{
+  width:clamp(140px,38vw,200px) !important;
+  height:clamp(140px,38vw,200px) !important;
+  border-radius:50%;
+  object-fit:cover;
+  margin:14px auto;
+  display:block;
+  border:5px solid #4CAF50;
+}
+#modalDevolucion .modal-content{
+  padding:32px 20px 16px 20px; /* menos padding abajo */
+}
+
+#modalDevolucion .modal-content p{margin:6px 0;font-size:14px;}
+
+/* === FIX BOTONES === */
+#modalDevolucion .modal-footer{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  padding:20px 0 0 0 !important; /* quita el blanco */
+  margin:0 !important;
+  overflow:hidden !important;
+}
+#RegistrarDevolucion,#CancelarDevolucion{
+  border-radius:999px;
+  width:52px;height:52px;
+  display:flex;align-items:center;justify-content:center;
+}
+
+/* ===== BLOQUEO ABSOLUTO DEL SCROLL ===== */
+#modalDevolucion,
+#modalDevolucion *{
+  overflow:hidden !important;
+}
+
+/* excepción */
+#modalDevolucion .modal-footer{
+  overflow: visible !important;
+}
+
+
+/* anula fixed-footer SOLO aquí */
+#modalDevolucion.modal-fixed-footer .modal-content{
+  height:auto !important;
+  max-height:none !important;
+  overflow:hidden !important;
+}
+
+
+
+
+
+
+
+
+/* 🖥️ Contenedor principal de la laptop */
+.laptop-frame {
+  position: relative;
+  width: 100%;
+  max-width: unset;
+  margin: 0 auto;
+}
+
+/* 🖼️ Imagen de fondo de la laptop */
+.laptop-background {
+  width: 100%;
+  height: auto;
+  display: block;
+  position: relative;
+  z-index: 0;
+}
+
+/* 📺 Área blanca de la laptop donde se monta la carta */
+.pantalla-laptop {
+  position: absolute;
+  top: 8.5%;
+  left: 9.3%;
+  width: 81.3%;
+  height: 69.5%;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+/* 💥 Contenedor de la carta */
+#cardsAlumnos > .card-alumno-template {
+  width: 100% !important;
+  height: 100% !important;
+  display: flex !important;
+  justify-content: center !important;
+  align-items: center !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  box-sizing: border-box !important;
+  position: relative;
+  z-index: 3;
+}
+
+/* ✅ Carta ajustada */
+#cardsAlumnos .card {
+  width: 100% !important;
+  height: 100% !important;
+  margin: 0 auto !important;
+  border-radius: 20px;
+  box-sizing: border-box;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  z-index: 4;
+  float: none !important;
+}
+
+/* 🖼️ Imagen del alumno */
+.card .card-image {
+  position: relative;
+  width: 100%;
+  height: calc(100% - 44px);
+  overflow: hidden;
+
+  /* 🔴 Fondo animado tipo loading */
+background: linear-gradient(
+  120deg,
+  #071a38 0%,        /* azul marino profundo */
+  var(--udl-azul) 40%, /* base UDL */
+  #1e90ff 50%,      /* brillo tipo TRON */
+  var(--udl-azul) 60%,
+  #071a38 100%
+);
+  background-size: 300% 300%;
+  animation: loadingRojo 3.6s ease-in-out infinite;
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+@keyframes loadingRojo {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+
+
+.card .card-image img {
+  width: 50%;
+  height: auto;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+  border-radius: 10px;
+}
+
+/* 🕒 Hora */
+.card .card-image #horaAlumno {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  font-size: 12px;
+  padding: 3px 7px;
+  border-radius: 8px;
+  z-index: 5;
+}
+
+/* ✅ Fecha */
+.card .card-image #fechaAlumno {
+  position: absolute;
+  top: 10px;
+  left: 10px;
+  background-color: rgba(0, 0, 0, 0.8);
+  color: white;
+  font-size: 12px;
+  padding: 3px 7px;
+  border-radius: 8px;
+  z-index: 5;
+}
+
+/* 🔵 Número redondo */
+.card-title {
+  position: absolute;
+  bottom: -20px;
+  right: 10px;
+  z-index: 5;
+}
+
+.card-title a {
+  width: 40px;
+  height: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  background-color: black;
+  color: white;
+  font-weight: bold;
+  font-size: 14px;
+  text-align: center;
+  text-decoration: none;
+}
+
+/* 📋 Contenido de la carta */
+.card .card-content {
+  background-color: #000;
+  color: white;
+  border-radius: 0 0 20px 20px;
+  padding: 0; /* 👈 QUITAMOS el padding que generaba el espacio blanco */
+  text-align: center;
+  box-sizing: border-box;
+  margin: 0;
+  flex: 0 0 auto;
+}
+
+.card .card-content p {
+  font-size: 10px;
+  margin: 2px 0;
+  font-weight: bold;
+  line-height: 1.1;
+}
+
+/* Número del equipo */
+.card span#noEquipo {
+  font-size: 13px !important;
+  font-weight: bold;
+}
+
+/* 💻 Ajuste para pantallas grandes (≥1025px) */
+@media screen and (min-width: 1025px) {
+  .pantalla-laptop {
+    height: 57%;
+    margin-top: 30px;
+  }
+
+  #cardsAlumnos .card {
+    height: 100% !important;
+  }
+
+  .card .card-image {
+    height: calc(100% - 20px);
+  }
+}
+
+/* 📱 Responsivo para pantallas medianas */
+@media screen and (max-width: 1024px) {
+  .pantalla-laptop {
+    top: 8%;
+    left: 7%;
+    width: 86%;
+    height: 65%;
+  }
+
+  #cardsAlumnos .card {
+    width: 100% !important;
+    height: 100% !important;
+  }
+
+  .card .card-image img {
+    width: 60%;
+  }
+
+  .card .card-image {
+    height: calc(100% - 40px);
+  }
+}
+
+/* 🖥️ Responsivo para pantallas medianas */
+@media screen and (max-width: 1024px) {
+  .pantalla-laptop {
+    top: 6%;
+    left: 5.5%;
+    width: 89%;
+    height: 72%;
+  }
+
+  #cardsAlumnos .card {
+    width: 100% !important;
+    height: 100% !important;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .card .card-image {
+    height: calc(100% - 24px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .card .card-image img {
+    width: 65%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .card .card-title {
+    bottom: -14px !important;
+    right: 6px !important;
+  }
+
+  .card .card-title a {
+    width: 20px !important;
+    height: 20px !important;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .card span#noEquipo {
+    font-size: 14px !important;
+  }
+
+     .card span#etqEquipo {
+    font-size: 14px !important;
+  }
+
+  #nombreAlumno {
+    font-size: 9px !important; /* ⬅️ antes 6px */
+  }
+
+  .card .card-image #horaAlumno,
+  .card .card-image #fechaAlumno {
+    font-size: 10px;      /* ⬅️ −2px */
+    padding: 1px 3px;
+  }
+
+  .card .card-content {
+    height: 24px;
+    padding: 0 5px;
+    margin-top: 0;
+    z-index: 5;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0 0 20px 20px;
+  }
+
+  .card .card-content p {
+    font-size: 6px;
+    font-weight: bold;
+    margin: 0;
+    line-height: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  #matriculaAlumno,
+  #grupoAlumno {
+    display: none;
+  }
+}
+
+/* 📱 Responsivo para celulares */
+@media screen and (max-width: 480px) {
+  .pantalla-laptop {
+    top: 6%;
+    left: 5.5%;
+    width: 89%;
+    height: 72%;
+  }
+
+  #cardsAlumnos .card {
+    width: 100% !important;
+    height: 100% !important;
+    display: flex;
+    flex-direction: column;
+  }
+
+  .card .card-image {
+    height: calc(100% - 24px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .card .card-image img {
+    width: 65%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .card .card-title {
+    bottom: -14px !important;
+    right: 6px !important;
+  }
+
+  .card .card-title a {
+    width: 20px !important;
+    height: 20px !important;
+    font-size: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .card span#noEquipo {
+    font-size: 14px !important;
+  }
+
+    .card span#etqEquipo {
+    font-size: 14px !important;
+  }
+
+  #nombreAlumno {
+    font-size: 9px !important; /* ⬅️ antes 6px */
+  }
+
+  .card .card-image #horaAlumno,
+  .card .card-image #fechaAlumno {
+    font-size: 10px;      /* ⬅️ −2px */
+    padding: 1px 3px;
+  }
+
+  .card .card-content {
+    height: 24px;
+    padding: 0 5px;
+    margin-top: 0;
+    z-index: 5;
+    background: #000;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius: 0 0 20px 20px;
+  }
+
+  .card .card-content p {
+    font-size: 6px;
+    font-weight: bold;
+    margin: 0;
+    line-height: 1;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
+  #matriculaAlumno,
+  #grupoAlumno {
+    display: none;
+  }
+}

@@ -1,0 +1,144 @@
+:root{
+  --udl-azul:#0b2a5b;
+  --udl-rojo:#c8102e;
+}
+
+/* ================================
+   KERONE SYSTEMS - ANALISIS FILTROS
+   (SIN TOCAR INPUT TEXT DE MATERIALIZE)
+   ================================ */
+
+/* ESPACIADO BASE: NO SE ENCIMAN */
+.ks-analisis-filtro{
+  margin-top:6px !important;
+  margin-bottom:18px !important;
+}
+.ks-analisis-filtro .input-field{
+  margin:0 !important;
+}
+.ks-analisis-filtro .input-field label{
+  font-size:.72rem;
+}
+
+/* RECORTE CONTROLADO DEL INPUT TEXT (MANTIENE MATERIALIZE) */
+.ks-analisis-filtro input[type="text"]{
+  overflow:hidden;
+  text-overflow:ellipsis;
+  white-space:nowrap;
+}
+
+/* DATEPICKERS (ESTILO TIPO ajustesEq) */
+.ks-analisis-filtro input[type="date"]{
+  display:block;
+  width:100%;
+  max-width:100%;
+  height:36px;
+  box-sizing:border-box;
+  border-radius:12px;
+  padding:6px 2.6rem 6px 12px;
+  font-size:.88rem;
+  line-height:1;
+  text-align:center;
+  background:#fff;
+  appearance:none;
+  -webkit-appearance:none;
+  position:relative;
+}
+.ks-analisis-filtro input[type="date"]::-webkit-datetime-edit{
+  padding:0;
+}
+.ks-analisis-filtro input[type="date"]::-webkit-datetime-edit-fields-wrapper{
+  display:flex;
+  justify-content:center;
+}
+.ks-analisis-filtro input[type="date"]::-webkit-calendar-picker-indicator{
+  position:absolute;
+  right:8px;
+  opacity:1;
+  cursor:pointer;
+  margin:0;
+  padding:0;
+}
+
+/* BOTÓN AZUL */
+.ks-analisis-btn{
+  background:var(--udl-azul) !important;
+  border-radius:50% !important;
+  width:44px !important;
+  height:44px !important;
+  min-width:44px !important;
+  padding:0 !important;
+  display:flex !important;
+  align-items:center !important;
+  justify-content:center !important;
+}
+.ks-analisis-btn i{
+  margin:0 !important;
+  font-size:20px !important;
+  line-height:1 !important;
+}
+
+/* ================================
+   TABLET: TODO EN UNA FILA
+   ================================ */
+@media (max-width:992px){
+  .ks-analisis-filtro{
+    display:grid !important;
+    grid-template-columns:
+      minmax(180px,1fr)
+      minmax(150px,1fr)
+      minmax(150px,1fr)
+      44px;
+    gap:12px;
+    align-items:end;
+  }
+
+  .ks-analisis-filtro > .input-field{
+    padding:0 !important;
+    width:auto !important;
+    max-width:none !important;
+    flex:unset !important;
+  }
+
+  .ks-analisis-filtro input[type="date"]{
+    height:44px;
+    font-size:.86rem;
+    padding:6px 2.4rem 6px 10px;
+    white-space:nowrap;
+  }
+}
+
+/* ================================
+   MÓVIL: TODO EN UNA FILA (SIN ENCIMARSE)
+   ================================ */
+@media (max-width:600px){
+  .ks-analisis-filtro{
+    display:grid !important;
+    grid-template-columns:
+      minmax(0,1fr)
+      minmax(0,1fr)
+      minmax(0,1fr)
+      40px;
+    gap:10px;
+    align-items:end;
+  }
+
+  .ks-analisis-filtro .input-field label{
+    font-size:.65rem;
+  }
+
+  .ks-analisis-filtro input[type="date"]{
+    height:40px;
+    font-size:.74rem;
+    padding:6px 2.1rem 6px 8px;
+  }
+
+  .ks-analisis-btn{
+    width:40px !important;
+    height:40px !important;
+    min-width:40px !important;
+  }
+  .ks-analisis-btn i{
+    font-size:18px !important;
+  }
+}

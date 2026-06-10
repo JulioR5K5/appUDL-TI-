@@ -1,0 +1,762 @@
+:root{
+  --udl-azul:#0b2a5b;
+  --udl-rojo:#c8102e;
+}
+
+/* ===================== ALUMNOS ===================== */
+
+.ks-alumnos-container{
+    margin-top:40px;
+}
+
+.ks-alumno-card{
+    border-radius:18px;
+    overflow:hidden;
+    height: auto;
+}
+
+/* CONTENEDOR CIRCULAR */
+.ks-alumno-avatar{
+    width:110px;
+    height:110px;
+    border-radius:50%;
+    border:2px solid var(--udl-azul);
+    overflow:hidden;
+    margin:0 auto 12px;
+
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* IMAGEN REAL */
+.ks-alumno-img{
+    width:85%;
+    height:85%;
+    object-fit:contain;   /* 🔑 CLAVE */
+    border-radius:50%;
+}
+
+
+
+.ks-label{
+    font-weight:600;
+    font-size:.9rem;
+    color:#555;
+    margin:4px 0 0;
+}
+
+.ks-valor{
+    font-size:1rem;
+    font-weight:500;
+    margin:0 0 6px;
+}
+
+.ks-card-actions{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:12px 16px;
+}
+
+/* 🔒 BOTÓN BLOQUEO */
+.ks-btn-lock{
+    background:#c8102e;
+}
+
+.ks-btn-lock.bloqueado{
+    background:#7d7e7d;
+}
+
+/* 📄 BOTÓN HISTORIAL */
+.ks-btn-historial{
+    background: var(--udl-azul);
+    border-radius:20px;
+
+    display:inline-flex;          /* 🔑 no flex normal */
+    align-items:center;
+    justify-content:center;
+
+    gap:6px;
+    padding:0 18px;
+
+    height:40px;                  /* 🔑 fuerza alineación vertical */
+    line-height:40px;             /* 🔑 mata bug Materialize */
+}
+
+/* ICONO */
+.ks-btn-historial i{
+    line-height:1;                /* 🔑 evita empuje */
+    margin:0;
+}
+
+#buscadorAlumnos:focus{
+    border-bottom: 1px solid var(--udl-azul) !important;
+    box-shadow: 0 1px 0 0 var(--udl-azul) !important;
+}
+
+.input-field input[type=text]:focus + label{
+    color: var(--udl-azul) !important;
+}
+
+.input-field .prefix.active{
+    color: var(--udl-azul) !important;
+}
+
+/* =========================
+   RESPONSIVE
+   small y medium
+   ========================= */
+@media (max-width: 992px){
+
+    .ks-text-historial{
+        display:none;
+    }
+
+    .ks-btn-historial{
+        width:42px;
+        height:42px;
+        padding:0;
+        border-radius:50%;
+    }
+
+}
+
+
+/* =========================
+   OVERRIDE MATERIALIZE
+   ========================= */
+
+/* 🔒 BOTÓN BLOQUEO */
+.ks-btn-lock:hover,
+.ks-btn-lock:focus,
+.ks-btn-lock:active{
+    background-color: var(--udl-rojo) !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+/* 🔒 BLOQUEADO (GRIS) */
+.ks-btn-lock.bloqueado:hover,
+.ks-btn-lock.bloqueado:focus,
+.ks-btn-lock.bloqueado:active{
+    background-color: #7d7e7d !important;
+}
+
+/* 📄 BOTÓN HISTORIAL (SIEMPRE ROJO) */
+.ks-btn-historial:hover,
+.ks-btn-historial:focus,
+.ks-btn-historial:active{
+    background-color: var(--udl-rojo) !important;
+    box-shadow: none !important;
+    outline: none !important;
+}
+
+
+/* ⭐ BOTÓN ASIGNACIÓN ACTIVO (MEDALLA) */
+.ks-btn-asignacion {
+    background: linear-gradient(145deg, #f7b733, #f12711); /* amarillo-naranja */
+}
+
+.ks-btn-asignacion i {
+    color: #ffffff; /* icono negro */
+}
+
+/* ⭐ BOTÓN ASIGNACIÓN INACTIVO */
+.ks-btn-asignacion.inactivo {
+    background: #9e9e9e; /* gris */
+}
+
+.ks-btn-asignacion.inactivo i {
+    color: #fff; /* icono blanco */
+}
+
+
+/* =====================
+   MODAL BLOQUEO
+   ===================== */
+
+.ks-modal-bloqueo{
+    border-radius:20px;
+    overflow:hidden;                 /* bordes redondeados intactos */
+}
+
+/* HEADER COMO NAV */
+.ks-modal-nav{
+    background:var(--udl-rojo);
+    height:56px;
+    line-height:56px;
+}
+
+.ks-modal-nav .nav-wrapper{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:0 16px;
+}
+
+.ks-modal-title{
+    color:#fff;
+    font-size:1.25rem;
+    font-weight:600;
+}
+
+/* CONTENIDO */
+.ks-modal-body{
+    padding:24px;                    /* contenido completo visible */
+}
+
+/* AVATAR */
+.ks-modal-avatar{
+    width:120px;
+    height:120px;
+    border-radius:50%;
+    border:2px solid var(--udl-azul);
+    overflow:hidden;
+    margin:0 auto 12px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+/* Imagen alumno modal bloqueo */
+#modalImgAlumno{
+    width:85%;
+    height:85%;
+    object-fit:contain;   
+    border-radius:50%;
+}
+
+.ks-modal-avatar img{
+    width:85%;
+    height:85%;
+    border: radius 50%;;
+    object-fit:contain;
+}
+
+/* FECHAS */
+.ks-row-fecha{
+    margin-top:16px;
+}
+
+.ks-fecha-actual,
+.ks-fecha-picker{
+    display:flex;
+    flex-direction:column;
+    text-align:left;
+}
+
+.ks-label-fecha{
+    font-size:.85rem;
+    color:#666;
+    margin-bottom:2px;
+}
+
+.ks-valor-fecha{
+    font-size:1rem;
+    font-weight:600;
+}
+
+.ks-fecha-picker input[type="date"]{
+    margin:0;
+    height:38px;
+}
+
+/* DÍAS */
+.ks-dias-bloqueo{
+    margin-top:18px;
+    text-align:left;
+}
+
+/* FOOTER */
+.ks-modal-footer{
+    display:flex;
+    justify-content:space-evenly;
+    align-items:center;
+    padding:16px 0 24px;             /* sube botones SIN cortar */
+    border-top:none;
+    background:#fff;                 /* mantiene todo visible */
+}
+
+/* BOTONES */
+.ks-btn-confirmar{
+    background: var(--udl-azul);
+}
+
+.ks-btn-confirmar:hover{
+    background: var(--udl-rojo);
+}
+
+.ks-btn-cancelar{
+    background:var(--udl-rojo);
+}
+
+.ks-btn-cancelar:hover{
+    background: var(--udl-azul);
+}
+
+@media (min-width:600px){
+    .ks-dias-bloqueo{
+        text-align:left;
+    }
+}
+
+
+/* ===== FIX: QUE NO SE CORTEN LOS BOTONES (SIN SCROLL) ===== */
+#modalBloquearAlumno.ks-modal-bloqueo{
+    max-height: 92vh !important;      /* más alto para que quepa el footer */
+    height: auto !important;
+    top: 4vh !important;
+    bottom: auto !important;
+    overflow: hidden;                 /* mantiene bordes redondeados */
+}
+
+/* el contenido NO debe empujar al footer */
+#modalBloquearAlumno .modal-content.ks-modal-body{
+    padding: 18px 18px 14px !important;
+}
+
+/* footer siempre visible */
+#modalBloquearAlumno .modal-footer.ks-modal-footer{
+    padding: 10px 0 18px !important;
+    min-height: 64px !important;
+}
+
+/* ===== AJUSTE MOBILE: COMPRIMIR PARA QUE QUEPA TODO ===== */
+@media (max-width: 600px){
+
+    #modalBloquearAlumno.ks-modal-bloqueo{
+        width: 92% !important;
+        max-height: 90vh !important;
+        top: 5vh !important;
+        border-radius: 20px !important;
+    }
+
+    #modalBloquearAlumno .modal-content.ks-modal-body{
+        padding: 14px 14px 10px !important;
+    }
+
+    /* avatar más chico para que NO se corte el footer */
+    #modalBloquearAlumno .ks-modal-avatar{
+        width: 96px !important;
+        height: 96px !important;
+        margin: 0 auto 10px !important;
+    }
+
+    #modalBloquearAlumno .ks-modal-nav{
+        height: 50px !important;
+        line-height: 50px !important;
+    }
+
+    #modalBloquearAlumno .ks-modal-title{
+        font-size: 1.1rem !important;
+    }
+
+    #modalBloquearAlumno #modalNombreAlumno{
+        font-size: 1rem !important;
+        margin: 8px 0 10px !important;
+    }
+
+    #modalBloquearAlumno .ks-row-fecha{
+        margin-top: 10px !important;
+    }
+
+    #modalBloquearAlumno .ks-dias-bloqueo{
+        margin-top: 12px !important;
+    }
+
+    #modalBloquearAlumno .modal-footer.ks-modal-footer{
+        padding: 8px 0 16px !important;
+        min-height: 62px !important;
+    }
+}
+
+
+/* =====================
+   DESCRIPCIÓN BLOQUEO
+   ===================== */
+#modalBloquearAlumno #descripBlock{
+    margin:0;
+    height:72px;
+    min-height:72px;
+    max-height:72px;
+    resize:none;
+    overflow:hidden;          /* no scroll */
+    padding:8px 10px;
+    box-sizing:border-box;
+    border:1px solid #d9d9d9;
+    border-radius:10px;
+    outline:none;
+}
+
+#modalBloquearAlumno #descripBlock:focus{
+    border-color:var(--udl-azul);
+}
+
+@media (max-width:600px){
+    #modalBloquearAlumno #descripBlock{
+        height:64px;
+        min-height:64px;
+        max-height:64px;
+        padding:7px 10px;
+    }
+}
+
+
+
+/* =====================
+   MODAL DESBLOQUEO
+   ===================== */
+
+.ks-modal-desbloqueo{
+    border-radius:20px;
+    overflow:hidden;
+}
+
+/* HEADER GRIS */
+.ks-modal-nav-desbloqueo{
+    background:#9e9e9e;              /* gris */
+    height:56px;
+    line-height:56px;
+}
+
+#modalImgAlumnoDesb{
+    width:85%;
+    height:85%;
+    object-fit:contain;   /* 🔑 CLAVE */
+    border-radius:50%;
+}
+
+
+
+.ks-modal-nav-desbloqueo .nav-wrapper{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:0 16px;
+}
+
+/* reutiliza estilos existentes */
+.ks-modal-desbloqueo .ks-modal-body{
+    padding:24px;
+}
+
+/* ===== FIX ALTURA SIN SCROLL ===== */
+#modalDesbloquearAlumno.ks-modal-desbloqueo{
+    max-height:92vh !important;
+    height:auto !important;
+    top:4vh !important;
+    bottom:auto !important;
+    overflow:hidden;
+}
+
+#modalDesbloquearAlumno .modal-content.ks-modal-body{
+    padding:18px 18px 14px !important;
+}
+
+#modalDesbloquearAlumno .modal-footer.ks-modal-footer{
+    padding:10px 0 18px !important;
+    min-height:64px !important;
+}
+
+@media (max-width:600px){
+
+    #modalDesbloquearAlumno.ks-modal-desbloqueo{
+        width:92% !important;
+        max-height:90vh !important;
+        top:5vh !important;
+        border-radius:20px !important;
+    }
+
+    #modalDesbloquearAlumno .modal-content.ks-modal-body{
+        padding:14px 14px 10px !important;
+    }
+
+    #modalDesbloquearAlumno .ks-modal-avatar{
+        width:96px !important;
+        height:96px !important;
+        margin:0 auto 10px !important;
+    }
+
+    #modalDesbloquearAlumno .ks-modal-nav-desbloqueo{
+        height:50px !important;
+        line-height:50px !important;
+    }
+
+    #modalDesbloquearAlumno .ks-modal-title{
+        font-size:1.1rem !important;
+    }
+
+    #modalDesbloquearAlumno #modalNombreAlumnoDesb{
+        font-size:1rem !important;
+        margin:8px 0 10px !important;
+    }
+
+    #modalDesbloquearAlumno .ks-row-fecha{
+        margin-top:10px !important;
+    }
+
+    #modalDesbloquearAlumno .modal-footer.ks-modal-footer{
+        padding:8px 0 16px !important;
+        min-height:62px !important;
+    }
+}
+
+
+/* =====================
+   DESCRIPCIÓN DESBLOQUEO
+   ===================== */
+#modalDesbloquearAlumno #descripDesbloqueo{
+    margin:0;
+    height:72px;
+    min-height:72px;
+    max-height:72px;
+    resize:none;
+    overflow:hidden;          /* sin scroll */
+    padding:8px 10px;
+    box-sizing:border-box;
+    border:1px solid #d9d9d9;
+    border-radius:10px;
+    outline:none;
+}
+
+#modalDesbloquearAlumno #descripDesbloqueo:focus{
+    border-color:#9e9e9e;     /* gris */
+}
+
+@media (max-width:600px){
+    #modalDesbloquearAlumno #descripDesbloqueo{
+        height:64px;
+        min-height:64px;
+        max-height:64px;
+        padding:7px 10px;
+    }
+}
+
+
+
+/* =====================
+   MODAL ASIGNACIÓN
+   ===================== */
+
+.ks-modal-asignacion{
+    border-radius:20px;
+    overflow:hidden;
+}
+
+/* =====================
+   SELECT PERSONALIZADO
+   ===================== */
+
+#modalAsignarEquipo .input-field{
+    margin-top: 10px;
+}
+
+/* Select base */
+#selectEquipoAsignar{
+    display: block;
+    width: 100%;
+    height: 42px;
+    padding: 8px 12px;
+    border: 1px solid #d9d9d9;
+    border-radius: 12px;
+    background: #fff;
+    font-size: 0.95rem;
+    outline: none;
+    appearance: none;
+    cursor: pointer;
+}
+
+/* Focus */
+#selectEquipoAsignar:focus{
+    border-color: var(--udl-azul);
+}
+
+/* Dropdown abierto (solo afecta lista) */
+#selectEquipoAsignar option{
+    padding: 8px;
+}
+
+/* Altura del dropdown con scroll */
+#selectEquipoAsignar{
+    max-height: 42px;
+}
+
+/* Esto controla el tamaño del menú desplegado */
+#selectEquipoAsignar{
+    overflow-y: auto;
+}
+
+
+.ks-select-wrapper{
+    margin-top:10px;
+}
+
+.ks-label-select{
+    font-size: .9rem;
+    font-weight: 600;
+    color: #555;
+    margin-bottom: 6px;
+}
+
+.ks-select-asignar{
+    width:100%;
+    border: 1px solid #0b2a5b;
+    border-radius: 10px;
+    padding: 6px;
+    background: #fff;
+}
+
+/*Modal Asignado */
+
+/* =====================
+   MODAL EQUIPO ASIGNADO
+   ===================== */
+
+.ks-modal-asignado{
+    border-radius:20px;
+    overflow:hidden;
+}
+
+#selectEquipoAsignado{
+    display:block;
+    height:42px;
+}
+
+/* HEADER AZUL */
+.ks-modal-nav-asignado{
+    background: var(--udl-azul);
+    height:56px;
+    line-height:56px;
+}
+
+.ks-modal-nav-asignado .nav-wrapper{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:0 16px;
+}
+
+/* SELECT */
+.ks-select-asignado{
+    width:100%;
+    border:1px solid var(--udl-azul);
+    border-radius:12px;
+    padding:6px;
+    background:#fff;
+}
+
+/* BOTÓN CONFIRMAR CAMBIOS */
+.ks-btn-confirmar-cambios{
+    color:#fff;
+    font-weight:600;
+}
+
+
+/* =====================
+   MODAL HISTORIAL
+   ===================== */
+.ks-btn-detalle {
+  /* Dimensiones perfectas para un botón sutil pero clickeable */
+  width: 36px;
+  height: 36px;
+  border-radius: 50%; /* Esto lo hace completamente circular */
+  
+  /* Colores usando tu variable */
+  background-color: var(--udl-azul);
+  border: 2px solid var(--udl-azul);
+  color: #ffffff; /* Asegura que el icono de Materialize sea blanco por defecto */
+  
+  /* Alineación del icono al centro */
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+  outline: none;
+  box-shadow: 0 2px 5px rgba(11, 42, 91, 0.2);
+}
+
+/* Forzar tamaño de icono estándar de Materialize dentro del círculo */
+.ks-btn-detalle .material-icons {
+  font-size: 20px; 
+  display: block;
+}
+
+/* Efecto Hover (Elegante inversión de colores) */
+.ks-btn-detalle:hover {
+  background-color: transparent;
+  color: var(--udl-azul); /* El icono de Materialize cambia a azul automáticamente */
+  box-shadow: 0 4px 8px rgba(11, 42, 91, 0.3);
+  transform: translateY(-1px); /* Pequeño levante táctil */
+}
+
+/* Efecto Active (Cuando se presiona el botón) */
+.ks-btn-detalle:active {
+  transform: translateY(1px);
+  box-shadow: 0 1px 3px rgba(11, 42, 91, 0.2);
+}
+
+
+.ks-modal-historial{
+    border-radius:20px;
+    overflow:hidden;
+}
+
+.ks-modal-nav-historial{
+    background: var(--udl-azul);
+    height:56px;
+    line-height:56px;
+}
+
+#historialImgAlumno{
+    width:85%;
+    height:85%;
+    object-fit:contain;  
+    border-radius:50%;
+}
+
+
+
+
+.ks-modal-nav-historial .nav-wrapper{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+}
+
+.ks-historial-filtros{
+    display:flex;
+    justify-content:center;
+    gap:10px;
+    margin:16px 0;
+}
+
+.ks-btn-hist-filtro{
+    background: var(--udl-azul);
+    border-radius:12px;
+    padding:0 16px;
+    height:36px;
+    line-height:36px;
+}
+
+.ks-btn-hist-filtro:hover{
+    background: var(--udl-rojo);
+}
+
+.ks-historial-tabla-wrapper{
+    max-height:250px;
+    overflow-y:auto;
+    margin-top:10px;
+}
+
+.ks-historial-tabla th{
+    font-weight:600;
+    font-size:.9rem;
+}
+
+.ks-historial-tabla td{
+    font-size:.9rem;
+}
